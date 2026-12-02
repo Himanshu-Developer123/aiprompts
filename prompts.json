@@ -1,6 +1,6 @@
 {
   "schemaVersion": 6,
-  "version": 39,
+  "version": 40,
   "updatedAt": "2026-11-08T03:59:00Z",
   "categories": [
     {
@@ -9,9 +9,9 @@
       "icon": "https://i.ibb.co/7NJST4Y7/Pngtree-fire-logo-icon-template-5717520.png"
     },
     {
-      "id": "diwali",
-      "name": "Diwali",
-      "icon": "https://geminiguru.in/images/posts/diwali-photo-prompts-gemini-4-sparkler-night.jpeg"
+      "id": "newyear",
+      "name": "New Year",
+      "icon": "https://img.magnific.com/free-vector/happy-new-year-lettering-typography-design-greeting-banner-card_36662-2107.jpg?semt=ais_hybrid&w=740&q=80"
     },
     {
       "id": "spiritual-devotional",
@@ -650,344 +650,6 @@
       "type": "image"
     },
     {
-      "id": "red-sequin-saree-diwali-candle-glow",
-      "title": "Red Sequin Saree Diwali Candle Glow",
-      "description": "A cozy top-down Diwali portrait of a woman in a red sequin saree arranging tealight candles around a brass urli.",
-      "content": "",
-      "prompts": [
-        {
-          "title": "Prompt 1 · Image",
-          "text": "Use the uploaded photo as the face reference and keep the face exactly the same, with natural skin tone and expression and no beautifying or reshaping. Show her in a red sequin saree with a sleeveless blouse, a white pearl choker and small stud earrings, sitting beside a glass table in a cozy living room. She carefully places small white tealight candles around a large brass urli bowl holding one big candle. Shot from a top-down angle, warm orange candle glow on her face, sofa and cushions softly blurred behind her, Diwali decor, cinematic moody lighting, ultra realistic, soft bokeh, 3:4 vertical."
-        }
-      ],
-      "categoryId": "trending",
-      "imageUrl": "https://promptpin.in/promptpin-images/red-sequin-saree-diwali-look-ai-photo-prompt-for-girls.webp",
-      "tags": [
-        "Diwali",
-        "Saree",
-        "Candles",
-        "Girls",
-        "Portrait",
-        "Festival"
-      ],
-      "difficulty": "beginner",
-      "isFeatured": false,
-      "views": 0,
-      "type": "image"
-    },
-    {
-      "id": "diwali-bazaar-shopping-boy",
-      "title": "Diwali Bazaar Shopping Portrait for Boys",
-      "description": "A lively festive portrait of a young man browsing a traditional Diwali bazaar full of lanterns, diyas and sweets.",
-      "content": "",
-      "prompts": [
-        {
-          "title": "Prompt 1 · Image",
-          "text": "Use the uploaded photo as the face reference and keep the face exactly the same, with natural skin tone and expression. A young man in a stylish festive kurta walks through a busy traditional Indian bazaar during Diwali, stopping at stalls piled with colorful clothes, brass lamps, paper lanterns, sweets and decorations. Warm golden string lights overhead, shoppers softly blurred behind him, vibrant festive energy. Cinematic color grading, high-resolution clarity, natural skin texture. Negative prompt: distorted face, duplicate people, cartoon look, plastic skin, watermark, text."
-        }
-      ],
-      "categoryId": "trending",
-      "imageUrl": "https://promptpin.in/promptpin-images/.thumbs/diwali-market-shopping-ai-photo-prompt-for-boys.webp",
-      "tags": [
-        "Diwali",
-        "Market",
-        "Boys",
-        "Kurta",
-        "Festival",
-        "Portrait"
-      ],
-      "difficulty": "beginner",
-      "isFeatured": false,
-      "views": 0,
-      "type": "image"
-    },
-    {
-      "id": "diwali-night-balcony-diya-girl",
-      "title": "Diwali Night Balcony Diya Portrait for Girls",
-      "description": "A warm 9:16 night portrait of a woman in a red saree holding a glowing diya on a fairy-lit balcony.",
-      "content": "",
-      "prompts": [
-        {
-          "title": "Prompt 1 · Image",
-          "text": "Create an ultra-realistic 9:16 portrait of the woman in the uploaded photo, keeping her face identical to the reference with natural skin texture and a lifelike expression. She wears a red saree with a golden border and stands on a balcony at night, cupping a glowing diya in both hands. Warm yellow-orange light from the flame softly lights her face, twinkling fairy lights glow behind her, her jewelry catches the light and her hair is neatly styled. Cinematic, festive and completely realistic."
-        }
-      ],
-      "categoryId": "trending",
-      "imageUrl": "https://promptpin.in/promptpin-images/.thumbs/diwali-night-diya-in-hands-ai-photo-prompt-for-girls.webp",
-      "tags": [
-        "Diwali",
-        "Diya",
-        "Saree",
-        "Girls",
-        "Balcony",
-        "Night"
-      ],
-      "difficulty": "beginner",
-      "isFeatured": false,
-      "views": 0,
-      "type": "image"
-    },
-    {
-      "id": "diwali-sparkler-night-boy",
-      "title": "Diwali Sparkler Night Portrait for Boys",
-      "description": "A confident young man in traditional wear holding a sparkler under golden bokeh lights on Diwali night.",
-      "content": "",
-      "prompts": [
-        {
-          "title": "Prompt 1 · Image",
-          "text": "Use the uploaded photo as the face reference and keep the face exactly the same, with no beautifying or changes. A handsome young man in an elegant sherwani or kurta stands outdoors on Diwali night holding a lit phooljhadi sparkler. Golden bokeh fairy lights hang behind him and glowing diyas line a ledge beside him. His expression is confident and joyful, and the scene feels warm, festive and culturally rich. Realistic photography, shallow depth of field, soft golden highlights."
-        }
-      ],
-      "categoryId": "trending",
-      "imageUrl": "https://promptpin.in/promptpin-images/.thumbs/diwali-sparkler-ai-photo-prompt-for-boys.webp",
-      "tags": [
-        "Diwali",
-        "Sparkler",
-        "Boys",
-        "Sherwani",
-        "Night",
-        "Festival"
-      ],
-      "difficulty": "beginner",
-      "isFeatured": false,
-      "views": 0,
-      "type": "image"
-    },
-    {
-      "id": "diwali-thali-maang-tikka-girl",
-      "title": "Diwali Thali and Maang Tikka Portrait",
-      "description": "A devotional festive portrait of a woman in a cream lehenga holding a brass thali of lit diyas.",
-      "content": "",
-      "prompts": [
-        {
-          "title": "Prompt 1 · Image",
-          "text": "Create an image of the woman from the reference photo, keeping her face exactly the same with realistic skin and expression. She sits gracefully in a cream floral lehenga with a stylish sleeveless blouse, holding a decorated brass thali of lit diyas in both hands. Head slightly tilted, soft smile, eyes toward the camera, long wavy hair styled to one side with a maang tikka, earrings, a necklace and golden bangles. Behind her are glowing fairy lights and candles in soft focus, with foreground diya bokeh. Cinematic composition, soft warm light, professional portrait quality."
-        }
-      ],
-      "categoryId": "trending",
-      "imageUrl": "https://promptpin.in/promptpin-images/.thumbs/traditional-diwali-look-with-maang-tikka-ai-photo-prompt.webp",
-      "tags": [
-        "Diwali",
-        "Lehenga",
-        "Maang Tikka",
-        "Thali",
-        "Girls",
-        "Traditional"
-      ],
-      "difficulty": "beginner",
-      "isFeatured": false,
-      "views": 0,
-      "type": "image"
-    },
-    {
-      "id": "diwali-rangoli-making-boy",
-      "title": "Diwali Rangoli Making Scene for Boys",
-      "description": "A young man in kurta pajama creating a large rangoli outside his home under a fireworks-lit sky.",
-      "content": "",
-      "prompts": [
-        {
-          "title": "Prompt 1 · Image",
-          "text": "Create an image of the man in the reference photo, matching his face and features as closely as possible. He kneels in front of his house in a traditional kurta and pajama, carefully shaping a large, intricate rangoli. It is Diwali night: colorful fireworks burst in the sky and many small diyas sit around and on the rangoli, filling the scene with a warm luminous glow. Realistic, cinematic, natural skin texture."
-        }
-      ],
-      "categoryId": "trending",
-      "imageUrl": "https://promptpin.in/promptpin-images/.thumbs/diwali-rangoli-making-ai-photo-prompt-for-boys.webp",
-      "tags": [
-        "Diwali",
-        "Rangoli",
-        "Boys",
-        "Kurta",
-        "Fireworks",
-        "Festival"
-      ],
-      "difficulty": "beginner",
-      "isFeatured": false,
-      "views": 0,
-      "type": "image"
-    },
-    {
-      "id": "red-saree-couple-diwali-balcony",
-      "title": "Couple Lighting Diyas on a Diwali Balcony",
-      "description": "A full-body seated couple portrait on a decorated balcony, lighting clay diyas together in red saree and cream kurta.",
-      "content": "",
-      "prompts": [
-        {
-          "title": "Prompt 1 · Image",
-          "text": "Ultra-realistic cinematic couple portrait, vertical 9:16, full body. Use both uploaded photos as identity references and preserve each face exactly, with no beautifying, blending or reshaping. A young Indian couple sits on a clean balcony floor on Diwali evening. She sits in a relaxed side-folded pose with both legs tucked to one side under her red saree with gold border; he sits cross-legged in a cream kurta with a maroon ethnic jacket. They lean toward a group of clay diyas and light one together, smiling warmly. Rows of glowing diyas, marigolds, fairy lights on the railing and a blurred city skyline behind them. Anatomically correct sitting poses, natural hands, realistic fabric folds, warm golden light on both faces, DSLR 50mm look. Negative prompt: twisted legs, extra limbs, fused bodies, deformed hands, altered faces, plastic skin."
-        }
-      ],
-      "categoryId": "trending",
-      "imageUrl": "https://promptpin.in/promptpin-images/.thumbs/red-saree-couple-diwali-balcony-diya-ai-photo-prompt.webp",
-      "tags": [
-        "Diwali",
-        "Couple",
-        "Balcony",
-        "Diya",
-        "Saree",
-        "Full Body"
-      ],
-      "difficulty": "intermediate",
-      "isFeatured": false,
-      "views": 0,
-      "type": "image"
-    },
-    {
-      "id": "boy-on-rangoli-holding-diya",
-      "title": "Boy Seated on Rangoli Holding a Diya",
-      "description": "A young man in a blue kurta sitting cross-legged on a decorative rangoli, cradling a glowing diya.",
-      "content": "",
-      "prompts": [
-        {
-          "title": "Prompt 1 · Image",
-          "text": "Use the uploaded photo as the face reference and keep the face exactly the same, with natural skin tone and expression. A young man in a blue kurta-pajama sits cross-legged on a colorful decorative rangoli on Diwali night, holding a glowing diya in both hands. More diyas surround him on the floor, warm fairy lights glow behind him, and blurred people and distant fireworks fill the background. Warm, vibrant, realistic festive photography."
-        }
-      ],
-      "categoryId": "trending",
-      "imageUrl": "https://promptpin.in/promptpin-images/.thumbs/boy-holding-diya-on-rangoli-diwali-ai-photo-prompt.webp",
-      "tags": [
-        "Diwali",
-        "Rangoli",
-        "Diya",
-        "Boys",
-        "Kurta",
-        "Night"
-      ],
-      "difficulty": "beginner",
-      "isFeatured": false,
-      "views": 0,
-      "type": "image"
-    },
-    {
-      "id": "diwali-street-market-diya-boy",
-      "title": "Choosing Diyas at a Diwali Street Market",
-      "description": "A young man in a cream kurta and brown jacket browsing a glowing diya stall at an evening Diwali market.",
-      "content": "",
-      "prompts": [
-        {
-          "title": "Prompt 1 · Image",
-          "text": "Ultra-realistic 9:16 portrait of a young man whose face matches the reference photo exactly, with natural skin tone and genuine expression. He wears a light cream kurta with a sleeveless brown jacket and stands in a busy Diwali street market in the evening, leaning slightly forward to pick diyas from a stall full of colorful lamps and decorations. Warm golden light from nearby shops, lively crowd, hanging lanterns and rich bokeh in the background. Looks like a high-end DSLR lifestyle shoot."
-        }
-      ],
-      "categoryId": "trending",
-      "imageUrl": "https://promptpin.in/promptpin-images/.thumbs/cream-kurta-and-jacket-diwali-ai-photo-prompt-for-boys.webp",
-      "tags": [
-        "Diwali",
-        "Market",
-        "Boys",
-        "Kurta",
-        "Lifestyle",
-        "Evening"
-      ],
-      "difficulty": "beginner",
-      "isFeatured": false,
-      "views": 0,
-      "type": "image"
-    },
-    {
-      "id": "pastel-green-saree-diwali-market-girl",
-      "title": "Pastel Green Saree at a Diwali Market",
-      "description": "A woman in a pastel green saree holding a diya plate under hanging paper lanterns in a night market.",
-      "content": "",
-      "prompts": [
-        {
-          "title": "Prompt 1 · Image",
-          "text": "Ultra-realistic 9:16 portrait of a young woman whose face is identical to the reference image, with natural skin and hair detail. She wears a pastel green saree with minimal jewelry and stands in a lively Diwali street market at night, holding a plate of diyas in one hand while looking up at colorful paper lanterns with a soft, warm smile. Glowing lights, candles and rich bokeh behind her, warm golden tones and natural reflections. Cinematic, professional lifestyle photography look."
-        }
-      ],
-      "categoryId": "trending",
-      "imageUrl": "https://promptpin.in/promptpin-images/.thumbs/pastel-green-saree-diwali-market-ai-photo-prompt-for-girls.webp",
-      "tags": [
-        "Diwali",
-        "Saree",
-        "Market",
-        "Girls",
-        "Lanterns",
-        "Night"
-      ],
-      "difficulty": "beginner",
-      "isFeatured": false,
-      "views": 0,
-      "type": "image"
-    },
-    {
-      "id": "yellow-saree-diwali-market-girl",
-      "title": "Yellow Designer Saree Diwali Market Look",
-      "description": "A woman in a yellow designer saree choosing diyas from a decorated market table in warm evening light.",
-      "content": "",
-      "prompts": [
-        {
-          "title": "Prompt 1 · Image",
-          "text": "Ultra-realistic 9:16 portrait of a young woman whose face matches the reference exactly, with realistic skin texture and a natural smile. She wears a designer yellow saree with a necklace, a wristwatch and a bracelet, standing at a Diwali market stall in the evening and thoughtfully selecting diyas from a beautifully decorated table. The glow of the diyas softly lights her face. Colorful lanterns and a softly blurred crowd behind her. Cinematic lighting, DSLR-level detail, natural depth of field."
-        }
-      ],
-      "categoryId": "trending",
-      "imageUrl": "https://promptpin.in/promptpin-images/.thumbs/yellow-saree-diwali-market-ai-photo-prompt-for-girls.webp",
-      "tags": [
-        "Diwali",
-        "Saree",
-        "Market",
-        "Girls",
-        "Yellow",
-        "Evening"
-      ],
-      "difficulty": "beginner",
-      "isFeatured": false,
-      "views": 0,
-      "type": "image"
-    },
-    {
-      "id": "diwali-gift-exchange-couple",
-      "title": "Diwali Gift Exchange Couple Portrait",
-      "description": "A heartfelt indoor couple moment with a navy sherwani and a pink saree, exchanging a wrapped gift.",
-      "content": "",
-      "prompts": [
-        {
-          "title": "Prompt 1 · Image",
-          "text": "Ultra-realistic 9:16 portrait of a young couple whose faces match the reference images exactly, with lifelike detail. They stand in a living room decorated with candles, fairy lights and marigold flowers. He wears a navy-blue sherwani and hands a wrapped Diwali gift to her; she smiles warmly in a pink saree with a necklace, a watch and a bracelet. Warm ambient light, soft depth of field, a cinematic and heartfelt moment like a luxury lifestyle photoshoot."
-        }
-      ],
-      "categoryId": "trending",
-      "imageUrl": "https://promptpin.in/promptpin-images/.thumbs/diwali-gift-couple-ai-photo-prompt-in-sherwani-and-saree.webp",
-      "tags": [
-        "Diwali",
-        "Couple",
-        "Sherwani",
-        "Saree",
-        "Gift",
-        "Indoor"
-      ],
-      "difficulty": "beginner",
-      "isFeatured": false,
-      "views": 0,
-      "type": "image"
-    },
-    {
-      "id": "diwali-sky-lantern-rooftop-boy",
-      "title": "Diwali Rooftop Sky Lantern Portrait for Boys",
-      "description": "A dreamy twilight rooftop portrait of a man in a mustard kurta holding a glowing sky lantern.",
-      "content": "",
-      "prompts": [
-        {
-          "title": "Prompt 1 · Image",
-          "text": "Use the uploaded photo as the face reference and keep the face exactly the same, with no beautifying. A handsome young man in a mustard-yellow kurta stands on a rooftop on Diwali evening, holding a glowing sky lantern. The sky around him is filled with floating lanterns, the rooftop is strung with fairy lights and a softly lit city skyline fades into a twilight sky. Warm light on his face, cinematic and dreamy, golden-hour tones, soft depth of field, realistic photography."
-        }
-      ],
-      "categoryId": "trending",
-      "imageUrl": "https://promptpin.in/promptpin-images/.thumbs/happy-diwali-sky-lantern-ai-photo-prompt-for-boys.webp",
-      "tags": [
-        "Diwali",
-        "Sky Lantern",
-        "Rooftop",
-        "Boys",
-        "Kurta",
-        "Twilight"
-      ],
-      "difficulty": "beginner",
-      "isFeatured": false,
-      "views": 0,
-      "type": "image"
-    },
-    {
       "id": "chhath-puja-ghat-diya-girl",
       "title": "Chhath Puja Ghat Evening Portrait",
       "description": "A serene seated portrait of a woman in an ivory sari arranging diyas on the stone steps of a river ghat.",
@@ -1009,84 +671,6 @@
         "Traditional"
       ],
       "difficulty": "intermediate",
-      "isFeatured": false,
-      "views": 0,
-      "type": "image"
-    },
-    {
-      "id": "couple-lighting-diyas-balcony-close",
-      "title": "Couple Lighting Diyas Together at Night",
-      "description": "An intimate seated couple portrait lighting diyas on a fairy-lit balcony, glowing in warm yellow light.",
-      "content": "",
-      "prompts": [
-        {
-          "title": "Prompt 1 · Image",
-          "text": "Ultra-realistic 9:16 portrait of a young couple whose faces match the reference images exactly, with natural lighting and lifelike expressions. They sit on the floor of a beautifully decorated balcony at night, gently lighting diyas together. She wears a red saree with a golden border and he wears a cream kurta with a maroon jacket. The warm yellow glow of the diyas lights their faces while fairy lights twinkle in soft bokeh behind them. Looks like a high-quality professional couple photoshoot."
-        }
-      ],
-      "categoryId": "trending",
-      "imageUrl": "https://promptpin.in/promptpin-images/.thumbs/couple-lighting-diyas-together-diwali-ai-photo-prompt.webp",
-      "tags": [
-        "Diwali",
-        "Couple",
-        "Diya",
-        "Balcony",
-        "Night",
-        "Romantic"
-      ],
-      "difficulty": "beginner",
-      "isFeatured": false,
-      "views": 0,
-      "type": "image"
-    },
-    {
-      "id": "pink-lehenga-diwali-sparkler-girl",
-      "title": "Pink Lehenga Diwali Sparkler Celebration",
-      "description": "A joyful night portrait of a woman in a pink gold-embroidered lehenga with a sparkler, friends and fireworks behind her.",
-      "content": "",
-      "prompts": [
-        {
-          "title": "Prompt 1 · Image",
-          "text": "Ultra-realistic professional DSLR photo, vertical 9:16, of the young woman from the uploaded reference. Preserve her face exactly with natural skin texture and no reshaping. She stands in the foreground at an outdoor Diwali celebration at night in a vibrant pink lehenga with gold embroidery and a light pink dupatta, minimal jewelry, long dark hair, laughing naturally while holding a lit sparkler safely in one hand. Three to four friends celebrate behind her, softly out of focus, each with a distinct face and outfit and plenty of space between them. Warm fairy lights overhead, rows of diyas, pink and gold fireworks in the sky. Mid-thigh framing, 50mm f/2.8 look, sharp focus on her eyes. Negative prompt: duplicate faces, merged bodies, extra fingers, plastic skin, oversaturation, watermark, text."
-        }
-      ],
-      "categoryId": "trending",
-      "imageUrl": "https://promptpin.in/promptpin-images/.thumbs/pink-lehenga-diwali-sparkler-ai-photo-prompt-for-girls.webp",
-      "tags": [
-        "Diwali",
-        "Lehenga",
-        "Sparkler",
-        "Girls",
-        "Friends",
-        "Fireworks"
-      ],
-      "difficulty": "intermediate",
-      "isFeatured": false,
-      "views": 0,
-      "type": "image"
-    },
-    {
-      "id": "white-kurta-balcony-diya-boy",
-      "title": "White Kurta Balcony Diya Portrait for Boys",
-      "description": "A full-body Diwali portrait of a man in a white kurta pajama lighting a clay diya on his home balcony.",
-      "content": "",
-      "prompts": [
-        {
-          "title": "Prompt 1 · Image",
-          "text": "Use the uploaded photo as the face reference and keep the face exactly the same. A cinematic, hyper-realistic full-body photo of a handsome young Indian man with a warm smile, front-facing, in a white kurta pajama with a red-striped wristwatch, leaning casually on his balcony railing while lighting a clay diya held in his hands. Many lit diyas sit on the floor and railing, Diwali string lights glow in soft bokeh behind him, golden volumetric light, shallow depth of field, high contrast."
-        }
-      ],
-      "categoryId": "trending",
-      "imageUrl": "https://promptpin.in/promptpin-images/.thumbs/white-kurta-diwali-balcony-diya-ai-photo-prompt-for-boys.webp",
-      "tags": [
-        "Diwali",
-        "Kurta",
-        "Balcony",
-        "Diya",
-        "Boys",
-        "Full Body"
-      ],
-      "difficulty": "beginner",
       "isFeatured": false,
       "views": 0,
       "type": "image"
@@ -1346,44 +930,6 @@
       "type": "image"
     },
     {
-      "id": "first-diwali-couple-together-ai-image-generating-prompts-romantic-couple-portraits-festive-decorations",
-      "title": "First Diwali Couple Together AI Image Generating Prompts – Romantic Couple Portraits & Festive Decorations",
-      "description": "Get first Diwali couple together AI image prompts with romantic diya, sparkler & rangoli portraits for Gemini & ChatGPT.",
-      "content": "",
-      "prompts": [
-        {
-          "title": "Prompt 1 · Image",
-          "text": "(Keep my face 100% identical to the uploaded reference image absolutely no facial changes, reshaping, beautification, smoothing, AI distortion, or identity alteration, strict face consistency) Create An ultra-realistic cinematic festive portrait of a handsome young South Asian couple sitting close together on the ground during Diwali, leaning against each other while jointly lighting a clay diya with thin wooden sticks. The man on the left wears an off-white embroidered chikankari kurta with white pajama pants, featuring textured dark hair and a neat beard. The smiling woman on the right wears a luxurious gold sequined lehenga set with a long-sleeved embellished choli, matching net dupatta with ornate border work, gold earrings, and long straight dark hair draped over her shoulder. The surrounding courtyard is richly decorated with orange and yellow marigold flower petals and glowing clay diyas on the floor, set against a background illuminated by strings of fairy lights that produce a soft golden bokeh. Shot on an 85mm lens with shallow depth of field, sharp subject focus, warm festive atmospheric lighting, and photorealistic 8K resolution. high-fidelity details in flawless 8K resolution. no watermark. Small handwritten cursive text “AllAiPromptHub.in” at the bottom-left corner ar 4:5 style raw quality high no face change, different identity, artificial beauty filter, smooth plastic skin, low quality, blurry details, distorted anatomy, unrealistic lighting, oversaturated colors."
-        },
-        {
-          "title": "Prompt 2 · Image",
-          "text": "(Keep my face 100% identical to the uploaded reference image absolutely no facial changes, reshaping, beautification, smoothing, AI distortion, or identity alteration, strict face consistency) Create An ultra-realistic cinematic portrait of a romantic young South Asian couple standing together on a decorated balcony at night during Diwali, looking lovingly into each other’s eyes while jointly holding a brass thali filled with glowing clay diyas and marigold flowers. The handsome man wears a rich off-white sherwani with intricate mirror-work embroidery, and the radiant woman wears a shimmering blush pink sequined lehenga set with a heavily embroidered sleeveless blouse and draped dupatta, accessorized with gold jhumka earrings and long dark hair. The dark night sky in the background bursts with vibrant red and golden fireworks over a blurred cityscape, with fairy lights and marigold garlands decorating the balcony rail. Shot on an 85mm lens with shallow depth of field, sharp subject focus on the couple, warm atmospheric lighting, and photorealistic 8K resolution. high-fidelity details in flawless 8K resolution. no watermark. Small handwritten cursive text “AllAiPromptHub.in” at the bottom-left corner ar 4:5 style raw quality high no face change, different identity, artificial beauty filter, smooth plastic skin, low quality, blurry details, distorted anatomy, unrealistic lighting, oversaturated colors."
-        },
-        {
-          "title": "Prompt 3 · Image",
-          "text": "(Keep my face 100% identical to the uploaded reference image absolutely no facial changes, reshaping, beautification, smoothing, AI distortion, or identity alteration, strict face consistency) Create An ultra-realistic cinematic festive portrait of a young South Asian couple posing close together while holding burning sparklers toward the camera during Diwali celebrations. The handsome man on the left wears a cream off-white chikankari kurta with intricate mirror-work embroidery and has styled voluminous dark hair with a trimmed beard. The beautiful young woman leaning on his shoulder smiles joyfully, wearing a vibrant magenta pink lehenga set featuring a mirror-work sleeveless blouse, sequential embellished skirt, matching sheer dupatta, gold jhumka earrings, and long straight dark hair flowing naturally. The background is filled with warm golden festive outdoor lighting, hanging marigold garlands, and paper lanterns creating a soft glowing bokeh. Shot on an 85mm lens with shallow depth of field, sharp focus on the couple and sparkling lights, warm atmospheric lighting, and photorealistic 8K resolution.  high-fidelity details in flawless 8K resolution. no watermark. Small handwritten cursive text “AllAiPromptHub.in” at the bottom-left corner ar 4:5 style raw quality high no face change, different identity, artificial beauty filter, smooth plastic skin, low quality, blurry details, distorted anatomy, unrealistic lighting, oversaturated colors."
-        },
-        {
-          "title": "Prompt 4 · Image",
-          "text": "(Keep my face 100% identical to the uploaded reference image absolutely no facial changes, reshaping, beautification, smoothing, AI distortion, or identity alteration, strict face consistency) Create An ultra-realistic cinematic portrait of a attractive young South Asian couple sitting together on a courtyard floor, placing glowing clay diyas around an elaborate flower rangoli during Diwali. The man wears a cream chikankari kurta with mirror-work, while the woman wears a deep magenta-pink embellished lehenga. The background features traditional doorway decorations with marigold garlands, brass lamps, and warm festive courtyard lighting. Shot on an 85mm lens with shallow depth of field, sharp focus, atmospheric lighting, and photorealistic 8K resolution. high-fidelity details in flawless 8K resolution. no watermark. Small handwritten cursive text “AllAiPromptHub.in” at the bottom-left corner ar 4:5 style raw quality high no face change, different identity, artificial beauty filter, smooth plastic skin, low quality, blurry details, distorted anatomy, unrealistic lighting, oversaturated colors."
-        }
-      ],
-      "categoryId": "trending",
-      "imageUrl": "https://allaiprompthub.in/wp-content/uploads/2026/10/viral-diwali-couple-ai-image-generating-prompts-2026.webp",
-      "tags": [
-        "Diwali",
-        "Couple",
-        "Festival",
-        "Romantic",
-        "Diya",
-        "Rangoli"
-      ],
-      "difficulty": "beginner",
-      "isFeatured": false,
-      "views": 0,
-      "type": "image"
-    },
-    {
       "id": "viral-realistic-karwa-chauth-ai-image-generating-prompts-for-women-red-saree-sindoor-channi-portraits",
       "title": "Viral Realistic Karwa Chauth AI Image Generating Prompts for Women – Red Saree, Sindoor, Channi Portraits",
       "description": "Get viral realistic Karwa Chauth AI image prompts for women with red Banarasi saree, sindoor, sieve & thali portraits for Gemini & ChatGPT.",
@@ -1421,52 +967,6 @@
         "Red Saree",
         "Festival",
         "Sindoor",
-        "Portrait",
-        "Cinematic"
-      ],
-      "difficulty": "beginner",
-      "isFeatured": false,
-      "views": 0,
-      "type": "image"
-    },
-    {
-      "id": "viral-diwali-diya-glow-ai-image-generating-prompts-for-girls-saree-fairy-lights-cinematic-portraits",
-      "title": "Viral Diwali Diya Glow AI Image Generating Prompts for Girls – Saree, Fairy Lights & Cinematic Portraits",
-      "description": "Get viral Diwali diya glow AI image prompts for girls with saree, fairy lights & cinematic close-up portraits for Gemini & ChatGPT.",
-      "content": "",
-      "prompts": [
-        {
-          "title": "Prompt 1 · Image",
-          "text": "(Keep my face 100% identical to the uploaded reference image absolutely no facial changes, reshaping, beautification, smoothing, AI distortion, or identity alteration, strict face consistency) Create An ultra-realistic cinematic extreme close-up portrait of a beautiful young South Asian woman shading her forehead with one hand while gazing down at a glowing clay diya held in her hands during Diwali. She wears a rich deep-red velvet blouse with silver beaded trim, large oxidized silver jhumka earrings, bold matte red lipstick, winged eyeliner, a tiny bindi, and loose wavy dark hair. The warm flickering flame casts a radiant light upward across her face against a dark low-key background. Shot on an 85mm lens with shallow depth of field, sharp facial focus, atmospheric chiaroscuro lighting, and photorealistic 8K resolution. high-fidelity details in flawless 8K resolution. no watermark. Small handwritten cursive text “AllAiPromptHub.in” at the bottom-left corner ar 4:5 style raw quality high no face change, different identity, artificial beauty filter, smooth plastic skin, low quality, blurry details, distorted anatomy, unrealistic lighting, oversaturated colors."
-        },
-        {
-          "title": "Prompt 2 · Image",
-          "text": "(Keep my face 100% identical to the uploaded reference image absolutely no facial changes, reshaping, beautification, smoothing, AI distortion, or identity alteration, strict face consistency) Create An ultra-realistic cinematic portrait of a beautiful young South Asian woman gazing upward while holding a string of glowing white fairy lights during Diwali. She wears a rich crimson-red saree with an embroidered sleeveless blouse, stack of black bangles, ornate gold chandelier earrings, and her dark hair styled in a half-up braid with soft waves. The background is filled with brass oil lamps and cascading string lights creating a soft golden bokeh. Shot on an 85mm lens with shallow depth of field, sharp subject focus, warm festive atmospheric lighting, and photorealistic 8K resolution. high-fidelity details in flawless 8K resolution. no watermark. Small handwritten cursive text “AllAiPromptHub.in” at the bottom-left corner ar 4:5 style raw quality high no face change, different identity, artificial beauty filter, smooth plastic skin, low quality, blurry details, distorted anatomy, unrealistic lighting, oversaturated colors."
-        },
-        {
-          "title": "Prompt 3 · Image",
-          "text": "(Keep my face 100% identical to the uploaded reference image absolutely no facial changes, reshaping, beautification, smoothing, AI distortion, or identity alteration, strict face consistency) Create An ultra-realistic cinematic side-profile portrait of a beautiful young South Asian woman holding a single lit clay diya lamp in cupped hands against a solid black background. She wears a vibrant crimson-red saree with a backless blouse, red bangles, silver jhumka earrings with hair chains (k splendour hair chains), and a delicate maang tikka. Her long straight dark hair flows down her back, illuminated by a subtle rim light and the warm flame casting a glow on her face. Shot on an 85mm lens with shallow depth of field, sharp subject focus, low-key atmospheric lighting, and photorealistic 8K resolution. high-fidelity details in flawless 8K resolution. no watermark. Small handwritten cursive text “AllAiPromptHub.in” at the bottom-left corner ar 4:5 style raw quality high no face change, different identity, artificial beauty filter, smooth plastic skin, low quality, blurry details, distorted anatomy, unrealistic lighting, oversaturated colors."
-        },
-        {
-          "title": "Prompt 4 · Image",
-          "text": "(Keep my face 100% identical to the uploaded reference image absolutely no facial changes, reshaping, beautification, smoothing, AI distortion, or identity alteration, strict face consistency) Create An ultra-realistic cinematic portrait of a young South Asian woman holding a single glowing clay diya in cupped hands during Diwali. She wears a deep mustard-yellow silk saree with gold woven borders over a long-sleeved dark brown blouse, accessorized with an intricate silver choker, matching silver bangles, glossy red lipstick, and a tiny bindi. Her dark hair is styled loose with soft waves. The warm flickering flame illuminates her face, set against a dark background with soft golden bokeh from brass oil lamps and marigold garlands. Shot on an 85mm lens with shallow depth of field, sharp subject focus, warm atmospheric lighting, and photorealistic 8K resolution. high-fidelity details in flawless 8K resolution. no watermark. Small handwritten cursive text “AllAiPromptHub.in” at the bottom-left corner ar 4:5 style raw quality high no face change, different identity, artificial beauty filter, smooth plastic skin, low quality, blurry details, distorted anatomy, unrealistic lighting, oversaturated colors."
-        },
-        {
-          "title": "Prompt 5 · Image",
-          "text": "(Keep my face 100% identical to the uploaded reference image absolutely no facial changes, reshaping, beautification, smoothing, AI distortion, or identity alteration, strict face consistency) Create An ultra-realistic cinematic portrait of a beautiful young South Asian woman sitting gracefully on a tiled floor during Diwali celebrations, holding a brass plate filled with lit clay diyas. She wears a shimmering mauve-purple sequined saree with an embroidered halter-neck blouse, accessorized with a gold maang tikka, dangling earrings, and a small bindi. The ambient lights cast a warm glow across her face. In the background, a circular marigold rangoli, candles, fairy lights, and a glowing “Happy Diwali” sign create a soft, warm bokeh effect. Shot on an 85mm lens with shallow depth of field, sharp subject focus, and photorealistic 8K resolution.  high-fidelity details in flawless 8K resolution. no watermark. Small handwritten cursive text “AllAiPromptHub.in” at the bottom-left corner ar 4:5 style raw quality high no face change, different identity, artificial beauty filter, smooth plastic skin, low quality, blurry details, distorted anatomy, unrealistic lighting, oversaturated colors."
-        },
-        {
-          "title": "Prompt 6 · Image",
-          "text": "(Keep my face 100% identical to the uploaded reference image absolutely no facial changes, reshaping, beautification, smoothing, AI distortion, or identity alteration, strict face consistency) Create An ultra-realistic cinematic portrait of a beautiful young South Asian woman sitting gracefully on a tiled floor during Diwali celebrations, holding a brass plate filled with lit clay diyas. She wears a shimmering mauve-purple sequined saree with an embroidered halter-neck blouse, accessorized with a gold maang tikka, dangling earrings, and a small bindi. The ambient lights cast a warm glow across her face. In the background, a circular marigold rangoli, candles, fairy lights, and a glowing “Happy Diwali” sign create a soft, warm bokeh effect. Shot on an 85mm lens with shallow depth of field, sharp subject focus, and photorealistic 8K resolution.  high-fidelity details in flawless 8K resolution. no watermark. Small handwritten cursive text “AllAiPromptHub.in” at the bottom-left corner ar 4:5 style raw quality high no face change, different identity, artificial beauty filter, smooth plastic skin, low quality, blurry details, distorted anatomy, unrealistic lighting, oversaturated colors."
-        }
-      ],
-      "categoryId": "trending",
-      "imageUrl": "https://allaiprompthub.in/wp-content/uploads/2026/10/viral-diwali-diya-glow-ai-image-prompts-for-girls.webp",
-      "tags": [
-        "Diwali",
-        "Diya",
-        "Saree",
-        "Festival",
         "Portrait",
         "Cinematic"
       ],
@@ -1832,1031 +1332,6 @@
           "title": "Template PDF",
           "type": "file",
           "url": "https://.../guide.pdf"
-        }
-      ]
-    },
-    {
-      "id": "diwali-night-terrace-phuljhari-white-kurta-portrait-image-prompt",
-      "title": "Diwali Night Terrace Portrait Image Prompt – White Kurta, Phuljhari & Fireworks",
-      "description": "An ultra-realistic 4K Diwali night portrait that keeps the uploaded man's real face and hair identical: a white kurta, a lit phuljhari in hand, a terrace wall with glowing diyas, fireworks in the sky and metallic 'Happy Diwali' text.",
-      "content": "",
-      "prompts": [
-        {
-          "title": "Prompt 1 · Image",
-          "text": "Ultra realistic 4K cinematic portrait of the same young man from the uploaded reference photo.\nIMPORTANT: Preserve his real face and real hair exactly as in the reference photo. Do not change his facial structure, eyes, nose, lips, skin tone, age, hairstyle, or natural features. He must clearly look like the same person.\nHe is standing on a terrace on Diwali night, wearing a white kurta with white pajama. One hand holds a lit phuljhari (sparkler) and he looks at it happily, while the other hand rests in his pajama pocket.\nThe background shows a dark night sky filled with colorful fireworks, and a terrace wall decorated with rows of glowing clay diyas.\nAdd elegant metallic gold 3D text \"Happy Diwali\" in the background, glowing softly behind him.\nWarm festive lighting from the sparkler and diyas, natural skin texture, realistic hands, cinematic depth of field, professional photography, highly realistic and natural, 4K quality."
-        }
-      ],
-      "categoryId": "diwali",
-      "imageUrl": "https://yourimageshare.com/ib/Tw0PNlBkwx.avif",
-      "tags": [
-        "Diwali",
-        "Phuljhari",
-        "Terrace",
-        "White Kurta",
-        "Fireworks",
-        "Portrait",
-        "men"
-      ],
-      "difficulty": "beginner",
-      "isFeatured": false,
-      "views": 0,
-      "type": "image",
-      "assets": [
-        {
-          "title": "Sample image",
-          "type": "image",
-          "url": "https://yourimageshare.com/ib/Tw0PNlBkwx.avif"
-        }
-      ]
-    },
-    {
-      "id": "diwali-balcony-linen-shirt-diya-lighting-portrait-image-prompt",
-      "title": "Diwali Balcony Portrait Image Prompt – Linen Shirt, Diya Lighting & Rangoli",
-      "description": "An ultra-realistic 4K Diwali portrait that keeps the uploaded man's face identical: a stylish traditional linen shirt, an earthen diya being lit, and a balcony or terrace decorated with fairy lights, lanterns, candles, garlands and rangoli.",
-      "content": "",
-      "prompts": [
-        {
-          "title": "Prompt 1 · Image",
-          "text": "Ultra realistic 4K HD Diwali festival scene of the same handsome young man from the uploaded reference photo.\nIMPORTANT: Keep his face exactly the same as in the reference photo. No face change. Do not alter his facial structure, eyes, nose, lips, skin tone, age, hairstyle, or natural features. He must clearly look like the same person.\nHe is wearing a stylish traditional linen shirt and gracefully lighting an earthen diya lamp, holding the diya in his hand.\nThe background is an outdoor balcony or terrace with a modern festival look, decorated with fairy lights, lanterns, glowing candles, flower garlands, and an elegant rangoli.\nWarm golden cinematic lighting, realistic diya flame glow on his face and hands, natural skin tone, realistic hands, cinematic depth of field, professional photography, high quality, 4K HD."
-        }
-      ],
-      "categoryId": "diwali",
-      "imageUrl": "https://images.media.io/ai-effects/diwali5.png",
-      "tags": [
-        "Diwali",
-        "Diya",
-        "Balcony",
-        "Linen Shirt",
-        "Rangoli",
-        "Portrait",
-        "men"
-      ],
-      "difficulty": "beginner",
-      "isFeatured": false,
-      "views": 0,
-      "type": "image",
-      "assets": [
-        {
-          "title": "Sample image",
-          "type": "image",
-          "url": "https://images.media.io/ai-effects/diwali5.png"
-        }
-      ]
-    },
-    {
-      "id": "diwali-terrace-linen-shirt-diya-lamp-portrait-image-prompt",
-      "title": "Diwali Terrace Portrait Image Prompt – Linen Shirt, Earthen Diya & Fairy Lights",
-      "description": "An ultra-realistic 4K Diwali portrait that keeps the uploaded man's face identical: a stylish traditional linen shirt, an earthen diya lamp being lit, and a festive terrace with fairy lights, lanterns, candles, flower garlands and rangoli.",
-      "content": "",
-      "prompts": [
-        {
-          "title": "Prompt 1 · Image",
-          "text": "Ultra realistic 4K HD Diwali festival scene of the same handsome young man from the uploaded reference photo.\nIMPORTANT: Keep his face exactly the same as in the reference photo. No face change. Do not alter his facial structure, eyes, nose, lips, skin tone, age, hairstyle, or natural features. He must clearly look like the same person.\nHe is wearing a stylish traditional linen shirt and gracefully lighting an earthen diya lamp, holding the diya in his hand.\nThe background is an outdoor balcony or terrace with a modern festival look, decorated with fairy lights, lanterns, glowing candles, flower garlands, and an elegant rangoli.\nWarm golden cinematic lighting, realistic diya flame glow on his face and hands, natural skin tone, realistic hands, cinematic depth of field, professional photography, high quality, 4K HD."
-        }
-      ],
-      "categoryId": "diwali",
-      "imageUrl": "https://images.media.io/ai-effects/diwali6.png",
-      "tags": [
-        "Diwali",
-        "Diya",
-        "Terrace",
-        "Linen Shirt",
-        "Fairy Lights",
-        "Portrait",
-        "men"
-      ],
-      "difficulty": "beginner",
-      "isFeatured": false,
-      "views": 0,
-      "type": "image",
-      "assets": [
-        {
-          "title": "Sample image",
-          "type": "image",
-          "url": "https://images.media.io/ai-effects/diwali6.png"
-        }
-      ]
-    },
-    {
-      "id": "diwali-rooftop-cream-kurta-silk-dupatta-fireworks-image-prompt",
-      "title": "Diwali Rooftop Portrait Image Prompt – Cream Kurta, Silk Dupatta & Fireworks",
-      "description": "A cinematic 4K Diwali night portrait that keeps the uploaded man's face unchanged: a cream kurta with a silk dupatta, a flickering diya in his hand, and a modern rooftop terrace with fireworks, fairy lights and glowing rangoli.",
-      "content": "",
-      "prompts": [
-        {
-          "title": "Prompt 1 · Image",
-          "text": "Do not alter the face. Keep the man's face exactly the same as in the uploaded reference photo, including his facial structure, eyes, nose, lips, skin tone, age, hairstyle, and natural features. He must clearly look like the same person.\nA man in a cream kurta with a silk dupatta stands on a modern rooftop terrace under the night sky.\nThe background is filled with colorful fireworks, fairy lights, and glowing rangoli patterns.\nA diya flickers gently in his hand, casting warm golden highlights on his face and clothes.\nShot in DSLR-style sharpness, natural skin texture, realistic hands, cinematic depth of field, 4K cinematic effect."
-        }
-      ],
-      "categoryId": "diwali",
-      "imageUrl": "https://images.media.io/ai-effects/diwali11.png",
-      "tags": [
-        "Diwali",
-        "Rooftop",
-        "Cream Kurta",
-        "Silk Dupatta",
-        "Fireworks",
-        "Portrait",
-        "men"
-      ],
-      "difficulty": "beginner",
-      "isFeatured": false,
-      "views": 0,
-      "type": "image",
-      "assets": [
-        {
-          "title": "Sample image",
-          "type": "image",
-          "url": "https://images.media.io/ai-effects/diwali11.png"
-        }
-      ]
-    },
-    {
-      "id": "diwali-balcony-white-kurta-clay-diya-lighting-image-prompt",
-      "title": "Diwali Balcony Portrait Image Prompt – White Kurta, Clay Diya & Festive Lights",
-      "description": "A hyper-realistic 4K Diwali portrait that keeps the uploaded man's face identical: an elegant white kurta, a clay diya being lit, and a modern balcony or terrace with colored lights, lanterns, candles, garlands and rangoli.",
-      "content": "",
-      "prompts": [
-        {
-          "title": "Prompt 1 · Image",
-          "text": "A hyper-realistic 4K HD Diwali scene of the same handsome young man from the uploaded reference photo.\nIMPORTANT: His face must be identical to the reference photo, with no variations. Do not alter his facial structure, eyes, nose, lips, skin tone, age, hairstyle, or natural features. He must clearly look like the same person.\nHe is wearing a white kurta and looks elegant and cultured. He gracefully lights a clay diya, holding the diya upright in his hand.\nThe background is a modern, festive outdoor atmosphere: a balcony or terrace decorated with colored lights, lanterns, glowing candles, garlands, and an elegant rangoli.\nWarm golden cinematic lighting, realistic diya flame glow on his face and hands, natural skin tones, realistic hands, cinematic depth of field, professional photography, high quality, 4K HD."
-        }
-      ],
-      "categoryId": "diwali",
-      "imageUrl": "https://images.media.io/ai-effects/diwali-13.png",
-      "tags": [
-        "Diwali",
-        "Diya",
-        "Balcony",
-        "White Kurta",
-        "Rangoli",
-        "Portrait",
-        "men"
-      ],
-      "difficulty": "beginner",
-      "isFeatured": false,
-      "views": 0,
-      "type": "image",
-      "assets": [
-        {
-          "title": "Sample image",
-          "type": "image",
-          "url": "https://images.media.io/ai-effects/diwali-13.png"
-        }
-      ]
-    },
-    {
-      "id": "diwali-retro-1990s-white-embroidered-dress-phuljhari-woman-image-prompt",
-      "title": "Diwali Retro 1990s Portrait Image Prompt – White Embroidered Dress, Phuljhari & Diyas",
-      "description": "A retro 1990s-style 4K Diwali portrait that keeps the uploaded woman's face identical: a white embroidered traditional dress, a vibrant scarf, a lit phuljhari in hand, and a dusk setting with countless diyas and fairy lights.",
-      "content": "",
-      "prompts": [
-        {
-          "title": "Prompt 1 · Image",
-          "text": "An Indian woman lighting firecrackers in an open space at dusk, based on the uploaded reference photo.\nIMPORTANT: Her face must remain exactly the same as in the reference photo, with no alterations. Do not change her facial structure, eyes, nose, lips, skin tone, age, or natural features. She must look 100% like the same person in the uploaded photo.\nShe is wearing a traditional white embroidered dress with a vibrant scarf draped over one shoulder, fluttering in the light breeze. Her long, dark brown wavy hair blows to one side in the wind, revealing her face clearly.\nIn her other hand she holds a lit phuljhari (sparkler).\nThe background is filled with the warm glow of countless small oil lamps (diyas) placed on the ground, and strings of fairy lights hang from unseen structures, creating a festive Diwali atmosphere.\nStyled with a soft, nostalgic 1990s aesthetic, a slightly grainy film texture, and warm cinematic lighting from the diyas and fairy lights. Retro 4K quality, natural skin texture, realistic hands, professional and timeless Diwali portrait."
-        }
-      ],
-      "categoryId": "diwali",
-      "imageUrl": "https://images.media.io/ai-effects/diwali1.png",
-      "tags": [
-        "Diwali",
-        "Retro",
-        "1990s",
-        "Phuljhari",
-        "White Dress",
-        "Diyas",
-        "Portrait",
-        "women",
-        "girl"
-      ],
-      "difficulty": "beginner",
-      "isFeatured": false,
-      "views": 0,
-      "type": "image",
-      "assets": [
-        {
-          "title": "Sample image",
-          "type": "image",
-          "url": "https://images.media.io/ai-effects/diwali1.png"
-        }
-      ]
-    },
-    {
-      "id": "diwali-ghat-white-anarkali-diya-plate-bollywood-2000s-image-prompt",
-      "title": "Diwali Ghat Portrait Image Prompt – White Anarkali, Diya Plate & 2000s Bollywood Look",
-      "description": "A retro 4K Diwali portrait that keeps the uploaded girl's face identical: a white Anarkali suit with a multi-colored dupatta, a plate of diyas in hand, and an evening ghat lit by countless oil lamps and fairy lights in a 2000s Bollywood style.",
-      "content": "",
-      "prompts": [
-        {
-          "title": "Prompt 1 · Image",
-          "text": "A young Indian girl at a ghat in the evening, decorating it with diyas, based on the uploaded reference photo.\nIMPORTANT: Her face must remain exactly the same as in the reference photo, with no alterations. Do not change her facial structure, eyes, nose, lips, skin tone, age, or natural features. She must clearly look like the same person.\nShe is wearing a white Anarkali suit with a multi-colored dupatta featuring tiny gold hearts. Her pallu flows in the gentle breeze, while her long, dark brown wavy hair blows to one side, clearly showing her face. In her other hand she holds a plate full of diyas.\nThe background is filled with the warm glow of countless small oil lamps placed on the ground, with strings of fairy lights hanging from invisible structures, creating a festive Diwali atmosphere.\nCaptured in retro 4K quality with a soft, nostalgic aesthetic reminiscent of Bollywood films from the 2000s, enhanced by a subtle lens flare effect. Warm cinematic lighting, natural skin texture, realistic hands, cinematic depth of field."
-        }
-      ],
-      "categoryId": "diwali",
-      "imageUrl": "https://images.media.io/ai-effects/diwali2.png",
-      "tags": [
-        "Diwali",
-        "Ghat",
-        "Anarkali",
-        "Diyas",
-        "Retro",
-        "Bollywood",
-        "Portrait",
-        "girl",
-        "women"
-      ],
-      "difficulty": "beginner",
-      "isFeatured": false,
-      "views": 0,
-      "type": "image",
-      "assets": [
-        {
-          "title": "Sample image",
-          "type": "image",
-          "url": "https://images.media.io/ai-effects/diwali2.png"
-        }
-      ]
-    },
-    {
-      "id": "diwali-white-lehenga-henna-diya-glow-retro-portrait-image-prompt",
-      "title": "Diwali Retro Portrait Image Prompt – White Lehenga, Henna & Diya Glow",
-      "description": "A retro 4K Diwali portrait that keeps the uploaded girl's face identical: a traditional white lehenga with pink and gold tones, charm jewelry and henna, the warm glow of diyas on her face, and soft bokeh lights in the background.",
-      "content": "",
-      "prompts": [
-        {
-          "title": "Prompt 1 · Image",
-          "text": "A stunning retro 4K professional Diwali portrait of a girl, based on the uploaded reference photo.\nIMPORTANT: Her face must remain exactly the same as in the reference photo, with no alterations. Do not change her facial structure, eyes, nose, lips, skin tone, age, hairstyle, or natural features. She must clearly look like the same person.\nShe is dressed in a traditional white lehenga with charm jewelry and henna on her hands. The vibrant pink and gold tones of the outfit reflect the light.\nThe warm glow of Diwali diyas illuminates her face as she gently touches them, creating a serene and festive atmosphere.\nThe background has soft bokeh effects from distant lights.\nWarm cinematic lighting, natural skin texture, realistic hands, cinematic depth of field, professional photography, retro 4K quality."
-        }
-      ],
-      "categoryId": "diwali",
-      "imageUrl": "https://images.media.io/ai-effects/diwali3.png",
-      "tags": [
-        "Diwali",
-        "Lehenga",
-        "Henna",
-        "Diyas",
-        "Bokeh",
-        "Retro",
-        "Portrait",
-        "girl",
-        "women"
-      ],
-      "difficulty": "beginner",
-      "isFeatured": false,
-      "views": 0,
-      "type": "image",
-      "assets": [
-        {
-          "title": "Sample image",
-          "type": "image",
-          "url": "https://images.media.io/ai-effects/diwali3.png"
-        }
-      ]
-    },
-    {
-      "id": "diwali-temple-courtyard-red-silk-saree-diyas-marigold-image-prompt",
-      "title": "Diwali Temple Courtyard Portrait Image Prompt – Red Silk Saree, Marigold & Diyas",
-      "description": "A cinematic 4K Diwali portrait that keeps the uploaded woman's face unchanged: a red silk saree with gold embroidery, a temple courtyard with marigold garlands and rows of diyas, glowing sparklers and warm festive bokeh.",
-      "content": "",
-      "prompts": [
-        {
-          "title": "Prompt 1 · Image",
-          "text": "Keep the face exactly as in the uploaded reference photo. Do not change her facial structure, eyes, nose, lips, skin tone, age, hairstyle, or natural features. She must clearly look like the same person.\nA young woman in a red silk saree with gold embroidery stands in a temple courtyard decorated with marigold garlands and rows of diyas.\nA soft golden glow from the lamps lights her face, with sparklers glowing in the background.\nCinematic 4K portrait with warm colors and subtle festive bokeh, natural skin texture, realistic hands, cinematic depth of field, professional photography."
-        }
-      ],
-      "categoryId": "diwali",
-      "imageUrl": "https://images.media.io/ai-effects/diwali8.png",
-      "tags": [
-        "Diwali",
-        "Saree",
-        "Temple",
-        "Marigold",
-        "Diyas",
-        "Sparklers",
-        "Portrait"
-      ],
-      "difficulty": "beginner",
-      "isFeatured": false,
-      "views": 0,
-      "type": "image",
-      "assets": [
-        {
-          "title": "Sample image",
-          "type": "image",
-          "url": "https://images.media.io/ai-effects/diwali8.png"
-        }
-      ]
-    },
-    {
-      "id": "diwali-high-rise-balcony-sequin-lehenga-city-skyline-fireworks-image-prompt",
-      "title": "Diwali High-Rise Balcony Portrait Image Prompt – Sequin Lehenga, City Skyline & Fireworks",
-      "description": "A cinematic 4K Diwali portrait that keeps the uploaded woman's face unchanged: a shimmering modern sequin lehenga, a high-rise balcony with a glowing city skyline, fireworks and LED fairy lights, in a glossy magazine-style festive look.",
-      "content": "",
-      "prompts": [
-        {
-          "title": "Prompt 1 · Image",
-          "text": "Keep the face exactly the same as in the uploaded reference photo. Do not change her facial structure, eyes, nose, lips, skin tone, age, hairstyle, or natural features. She must clearly look like the same person.\nA young woman in a shimmering modern lehenga with sequins stands on a high-rise balcony, with a glowing city skyline behind her.\nThe background is filled with colorful fireworks and LED fairy lights, blending tradition and modernity.\nShot in cinematic 4K with a glossy magazine-style festive look, natural skin texture, realistic hands, cinematic depth of field, professional photography."
-        }
-      ],
-      "categoryId": "diwali",
-      "imageUrl": "https://images.media.io/ai-effects/diwali9.png",
-      "tags": [
-        "Diwali",
-        "Lehenga",
-        "Balcony",
-        "City Skyline",
-        "Fireworks",
-        "Fairy Lights",
-        "Portrait"
-      ],
-      "difficulty": "beginner",
-      "isFeatured": false,
-      "views": 0,
-      "type": "image",
-      "assets": [
-        {
-          "title": "Sample image",
-          "type": "image",
-          "url": "https://images.media.io/ai-effects/diwali9.png"
-        }
-      ]
-    },
-    {
-      "id": "diwali-yellow-mirror-work-lehenga-choli-diya-platter-garba-marigold-image-prompt",
-      "title": "Diwali Garba Portrait Image Prompt – Yellow Mirror-Work Lehenga Choli & Diya Platter",
-      "description": "A magical Diwali portrait that keeps the uploaded woman's face and body features unchanged: a bright yellow embroidered lehenga choli with mirror work, maang tikka, a platter of lit diyas, and a Garba-style marigold backdrop with bokeh lights.",
-      "content": "",
-      "prompts": [
-        {
-          "title": "Prompt 1 · Image",
-          "text": "A young woman celebrating the festival of Diwali, based on the uploaded reference photo.\nIMPORTANT: Keep the same face and body features as in the reference photo. Do not change her facial structure, eyes, nose, lips, skin tone, age, hair type, or natural features. She must clearly look like the same person.\nShe is wearing a bright yellow embroidered lehenga choli with mirror and thread work, paired with colorful bangles, a necklace, and earrings. Her long, dark hair keeps its original hair type and flows over one shoulder, with a delicate maang tikka on her forehead.\nHer expression is sweet and inviting, with a gentle smile and her eyes looking directly at the camera, conveying warmth and grace.\nHer pose is poised and devotional: she is seated, holding a platter with multiple lit diyas (oil lamps) in both hands, extended forward. The camera angle is at eye level, capturing her full presence.\nThe background is a softly blurred, dark, enchanting setting filled with numerous bokeh lights from other diyas in the foreground and background, creating a magical, ethereal glow. In the distance, a subtle outline of a traditional Indian idol or statue (Krishna or Radha) hints at a spiritual context.\nAdd festive Garba decorations with marigold flowers, an orange-yellow backdrop, and lights.\nWarm cinematic lighting, natural skin texture, realistic hands, cinematic depth of field, professional photography, 4K quality."
-        }
-      ],
-      "categoryId": "diwali",
-      "imageUrl": "https://images.media.io/ai-effects/diwali-14.png",
-      "tags": [
-        "Diwali",
-        "Lehenga Choli",
-        "Garba",
-        "Marigold",
-        "Diyas",
-        "Maang Tikka",
-        "Portrait"
-      ],
-      "difficulty": "beginner",
-      "isFeatured": false,
-      "views": 0,
-      "type": "image",
-      "assets": [
-        {
-          "title": "Sample image",
-          "type": "image",
-          "url": "https://images.media.io/ai-effects/diwali-14.png"
-        }
-      ]
-    },
-    {
-      "id": "diwali-night-red-sheer-saree-phuljhari-festive-crowd-fireworks-image-prompt",
-      "title": "Diwali Night Portrait Image Prompt – Red Sheer Saree, Phuljhari & Festive Crowd",
-      "description": "An ultra-detailed Diwali night portrait that keeps the uploaded woman's face identical: a red sheer saree with a matching blouse, a glowing phuljhari lighting her face, a festive crowd, fairy lights, diyas and multicolor fireworks.",
-      "content": "",
-      "prompts": [
-        {
-          "title": "Prompt 1 · Image",
-          "text": "A beautiful young woman in a stunning red sheer saree with a matching blouse, joyfully celebrating Diwali night, based on the uploaded reference photo.\nIMPORTANT: Her face must be exactly the same as the uploaded reference, 100% identical with no alteration. Do not change her facial structure, eyes, nose, lips, skin tone, age, hairstyle, or natural features. She must clearly look like the same person.\nShe is holding a glowing phuljhari (sparkler) in her hand, and the golden sparks light up her face with a festive glow. Her expression is full of happiness and excitement, with the sparkling light reflected in her eyes.\nIn the background, a large festive crowd is also celebrating Diwali, lighting diyas, waving sparklers, and enjoying the atmosphere, adding depth and realism to the scene.\nThe environment feels vibrant and alive, with multicolor fairy lights twinkling on nearby houses, diyas glowing on the ground, and the night sky bursting with multicolor fireworks that illuminate the surroundings.\nCaptured in the style of a professional DSLR night photograph, ultra-detailed, cinematic, natural skin texture, realistic hands, cinematic depth of field, 8K Full HD quality."
-        }
-      ],
-      "categoryId": "diwali",
-      "imageUrl": "https://images.media.io/ai-effects/diwali-15.png",
-      "tags": [
-        "Diwali",
-        "Saree",
-        "Phuljhari",
-        "Fireworks",
-        "Festive Crowd",
-        "Night",
-        "Portrait"
-      ],
-      "difficulty": "beginner",
-      "isFeatured": false,
-      "views": 0,
-      "type": "image",
-      "assets": [
-        {
-          "title": "Sample image",
-          "type": "image",
-          "url": "https://images.media.io/ai-effects/diwali-15.png"
-        }
-      ]
-    },
-    {
-      "id": "diwali-night-terrace-couple-white-kurta-yellow-lehenga-choli-phuljhari-image-prompt",
-      "title": "Diwali Night Couple Portrait Image Prompt – White Kurta, Yellow Lehenga Choli & Phuljhari",
-      "description": "A hyper-realistic 4K Diwali night portrait of a couple that keeps both faces and hair identical to the reference: a man in a white kurta, a woman in a yellow mirror-work lehenga choli with maang tikka, glowing sparklers, fireworks and a terrace wall lined with diyas.",
-      "content": "",
-      "prompts": [
-        {
-          "title": "Prompt 1 · Image",
-          "text": "A hyper-realistic 4K cinematic portrait of a young man and a young woman, based on the uploaded reference photo.\nIMPORTANT: Both faces must be identical to the reference photo. Preserve their real faces and real hair exactly. Do not change facial structure, eyes, nose, lips, skin tone, age, hairstyle, or natural features. They must clearly look like the same people.\nThey stand close together on a terrace on Diwali night.\nThe man, wearing a white kurta with white pajama, holds a lit phuljhari (sparkler) in one hand and looks at it with amusement, while his other hand is tucked into his pajama pocket.\nThe woman wears a bright yellow embroidered lehenga choli embellished with mirrors and thread work, accessorized with colorful bracelets, a necklace, and earrings. Her long, dark hair flows over her shoulders, and her forehead is adorned with an intricate maang tikka. She also holds a glittering phuljhari, and the golden sparks give her face a festive glow. The glittering light reflects in her eyes, and her expression is full of happiness and excitement.\nThe background features a night sky filled with fireworks and terrace walls adorned with gleaming oil lamps (diyas).\nNatural, festive, and highly realistic, with natural skin texture, realistic hands, warm cinematic lighting, cinematic depth of field, professional photography, 4K quality."
-        }
-      ],
-      "categoryId": "diwali",
-      "imageUrl": "https://images.media.io/ai-effects/diwali-16.png",
-      "tags": [
-        "Diwali",
-        "Couple",
-        "Terrace",
-        "White Kurta",
-        "Lehenga Choli",
-        "Phuljhari",
-        "Fireworks",
-        "Portrait"
-      ],
-      "difficulty": "beginner",
-      "isFeatured": false,
-      "views": 0,
-      "type": "image",
-      "assets": [
-        {
-          "title": "Sample image",
-          "type": "image",
-          "url": "https://images.media.io/ai-effects/diwali-16.png"
-        }
-      ]
-    },
-    {
-      "id": "diwali-terrace-couple-royal-red-kurta-green-lehenga-diya-thali-image-prompt",
-      "title": "Diwali Terrace Couple Portrait Image Prompt – Royal Red Kurta, Green Lehenga & Diya Thali",
-      "description": "An ultra-realistic 8K half-body Diwali couple portrait that keeps both faces identical to the reference: a young man in a royal red embroidered kurta holding a thali of diyas, a woman in a shimmering green lehenga lighting a diya, and a terrace with fairy lights and distant fireworks in soft bokeh.",
-      "content": "",
-      "prompts": [
-        {
-          "title": "Prompt 1 · Image",
-          "text": "Ultra-realistic 8K hyper-detailed, vibrant Diwali half-body couple portrait, based on the uploaded reference photo.\nIMPORTANT: Both faces must match the reference image exactly. Do not change facial structure, eyes, nose, lips, skin tone, age, hairstyle, or natural features. They must clearly look like the same people.\nThe setting is a beautifully decorated Indian terrace with fairy lights and glowing diyas, with a soft DSLR-style blurred background of distant fireworks in cinematic bokeh.\nThe young man (20 years old, slim fit) wears a royal red embroidered kurta and holds a decorated thali with glowing diyas, with a soft festive smile.\nThe young woman wears a shimmering green lehenga with embroidery, a festive hairstyle, and traditional jewelry. She is lighting a diya, her face softly glowing, with a graceful and happy expression.\nGreen glow from the diya, sparkling highlights, dreamy cinematic look, natural skin texture, realistic hands, cinematic depth of field, professional photography, 8K quality."
-        }
-      ],
-      "categoryId": "diwali",
-      "imageUrl": "https://images.media.io/ai-effects/diwali7.png",
-      "tags": [
-        "Diwali",
-        "Couple",
-        "Terrace",
-        "Red Kurta",
-        "Green Lehenga",
-        "Diya Thali",
-        "Portrait"
-      ],
-      "difficulty": "beginner",
-      "isFeatured": false,
-      "views": 0,
-      "type": "image",
-      "assets": [
-        {
-          "title": "Sample image",
-          "type": "image",
-          "url": "https://images.media.io/ai-effects/diwali7.png"
-        }
-      ]
-    },
-    {
-      "id": "diwali-palace-entrance-couple-lehenga-sherwani-90s-bollywood-image-prompt",
-      "title": "Diwali Palace Couple Portrait Image Prompt – Lehenga, Sherwani & 90s Bollywood Glow",
-      "description": "A retro 90s Bollywood-style Diwali portrait that keeps both faces unchanged: a couple in a coordinated lehenga and sherwani posing at a palace entrance decorated with hundreds of diyas and flower garlands, with warm golden tones and distant fireworks.",
-      "content": "",
-      "prompts": [
-        {
-          "title": "Prompt 1 · Image",
-          "text": "Keep both faces unchanged, exactly the same as in the uploaded reference photo. Do not change facial structure, eyes, nose, lips, skin tone, age, hairstyle, or natural features. They must clearly look like the same people.\nA couple in a coordinated lehenga and sherwani pose in front of a palace entrance decorated with hundreds of diyas and flower garlands.\nThe lighting is styled like a 90s Bollywood film, with soft grain, warm golden tones, and a dreamy cinematic glow.\nFireworks burst faintly in the distance, adding a festive atmosphere.\nNatural skin texture, realistic hands, cinematic depth of field, professional photography, retro 4K quality."
-        }
-      ],
-      "categoryId": "diwali",
-      "imageUrl": "https://images.media.io/ai-effects/diwali10.png",
-      "tags": [
-        "Diwali",
-        "Couple",
-        "Palace",
-        "Lehenga",
-        "Sherwani",
-        "Retro",
-        "Bollywood",
-        "Portrait"
-      ],
-      "difficulty": "beginner",
-      "isFeatured": false,
-      "views": 0,
-      "type": "image",
-      "assets": [
-        {
-          "title": "Sample image",
-          "type": "image",
-          "url": "https://images.media.io/ai-effects/diwali10.png"
-        }
-      ]
-    },
-    {
-      "id": "diwali-family-of-four-rangoli-diyas-fairy-lights-image-prompt",
-      "title": "Diwali Family Portrait Image Prompt – Family of Four, Rangoli & Diyas",
-      "description": "A realistic 4K Diwali family portrait that keeps all four real faces unchanged: a family in traditional festive outfits gathered around a large colored-powder rangoli, each holding a diya, with fairy lights, lanterns and sparklers lighting the night.",
-      "content": "",
-      "prompts": [
-        {
-          "title": "Prompt 1 · Image",
-          "text": "Preserve all real faces exactly as in the uploaded reference photo. Do not change anyone's facial structure, eyes, nose, lips, skin tone, age, hairstyle, or natural features. All four people must clearly look like the same people.\nA family of four dressed in traditional festive outfits gathers around a large rangoli made of colored powders, each person holding a diya.\nStrings of fairy lights hang across the walls, with lanterns and sparklers illuminating the night.\nThe image glows with authentic Diwali warmth, with natural skin texture, realistic hands, warm cinematic lighting, cinematic depth of field, professional photography, realistic 4K detail."
-        }
-      ],
-      "categoryId": "diwali",
-      "imageUrl": "https://images.media.io/ai-effects/diwali12.png",
-      "tags": [
-        "Diwali",
-        "Family",
-        "Rangoli",
-        "Diyas",
-        "Fairy Lights",
-        "Lanterns",
-        "Portrait"
-      ],
-      "difficulty": "beginner",
-      "isFeatured": false,
-      "views": 0,
-      "type": "image",
-      "assets": [
-        {
-          "title": "Sample image",
-          "type": "image",
-          "url": "https://images.media.io/ai-effects/diwali12.png"
-        }
-      ]
-    },
-    {
-      "id": "diwali-haveli-rangoli-champagne-gold-lehenga-cinematic-video-prompt",
-      "title": "Diwali Haveli Rangoli Cinematic Video Prompt – Champagne-Gold Lehenga & Diyas",
-      "description": "A cinematic Diwali video prompt that keeps the uploaded person's face identical: a champagne-gold lehenga, a Rajasthani haveli courtyard, a colorful rangoli, glowing diyas and a slow push-in from full-body to close-up.",
-      "content": "",
-      "prompts": [
-        {
-          "title": "Prompt 1 · Video",
-          "text": "Transform the person in the uploaded reference photo into a beautiful, cinematic Diwali celebration scene.\nIMPORTANT: Preserve the exact facial identity of the person in the uploaded photo. Do not change their face, facial structure, eyes, nose, lips, skin tone, age, or natural features. The final video must clearly look like the same person in the original photograph.\nDress the person in a luxurious champagne-gold traditional Indian lehenga with intricate embroidery, elegant gold jewelry, jhumka earrings, bangles, and a beautiful dupatta.\nPlace them in a magnificent traditional Rajasthani haveli courtyard decorated with marigold flower garlands, glowing golden lanterns, and traditional clay diyas.\nCreate a spectacular, colorful circular Diwali rangoli beneath their feet, decorated with intricate floral patterns in pink, purple, orange, blue, and golden colors.\nStart with a full-body cinematic shot. Hundreds of tiny golden glowing particles and orange marigold petals gently float through the air. Diyas gradually illuminate around the rangoli.\nThe person gently smiles and looks toward the camera. The camera slowly moves forward, transitioning smoothly from a full-body shot into an elegant close-up portrait.\nBeautiful warm golden lighting, magical festive atmosphere, realistic diya flames, cinematic depth of field, professional photography, ultra-realistic details, 4K quality.\nMaintain perfect facial consistency throughout the video. Natural human movements, realistic hands, no face distortion, no identity changes."
-        }
-      ],
-      "categoryId": "diwali",
-      "imageUrl": "https://yourimageshare.com/ib/BKCfNYlNtC.png",
-      "videoUrl": "https://yourimageshare.com/ib/R9qphY99Ij.mp4",
-      "tags": [
-        "Diwali",
-        "Lehenga",
-        "Rangoli",
-        "Haveli",
-        "Festival",
-        "Cinematic"
-      ],
-      "difficulty": "beginner",
-      "isFeatured": false,
-      "views": 0,
-      "type": "video",
-      "assets": [
-        {
-          "title": "Reference photo",
-          "type": "image",
-          "url": "https://yourimageshare.com/ib/qM6SB7IXcq.png"
-        },
-        {
-          "title": "Sample video",
-          "type": "video",
-          "url": "https://yourimageshare.com/ib/R9qphY99Ij.mp4"
-        }
-      ]
-    },
-    {
-      "id": "royal-diwali-night-cinematic-bazaar-video-prompt",
-      "title": "Royal Diwali Night – Cinematic Bazaar",
-      "description": "A 5-second cinematic Diwali video prompt that keeps the uploaded woman's face identical: a navy-blue silk saree with a gold peacock border, a festive night bazaar with diyas and rangoli, fireworks overhead and a slow walk toward the camera.",
-      "content": "",
-      "prompts": [
-        {
-          "title": "Prompt 1 · Video",
-          "text": "TITLE: ROYAL DIWALI NIGHT – CINEMATIC BAZAAR\nCreate an ultra-realistic cinematic 5-second Indian Diwali festival video using the uploaded personal photograph as the exact identity reference for the main female character.\nIDENTITY PRESERVATION:\nThe woman must look exactly like the person in the uploaded photograph. Preserve her original facial identity, face shape, eyes, nose, lips, skin tone and natural facial proportions. Do not change her identity or replace her face with an AI-generated face.\nWARDROBE:\nDress her in a luxurious royal navy-blue silk saree with a wide, intricate antique-gold embroidered border featuring beautiful turquoise peacock and floral motifs.\nPair it with a fitted bronze-gold short-sleeved traditional blouse.\nStyle her with elegant traditional gold earrings, delicate bangles and a small bindi. Her dark hair is neatly center-parted and tied back in a traditional Indian hairstyle.\nENVIRONMENT:\nPlace her in a beautiful traditional Indian Diwali street bazaar at night.\nThe narrow market street is lined with traditional wooden shops on both sides. Decorate the shopfronts with hanging orange and yellow marigold garlands, colorful flowers, warm hanging lanterns and rows of glowing traditional clay diyas.\nThe background is filled with Indian women shopping and walking naturally, wearing beautiful traditional silk sarees in green, magenta, red and mustard yellow.\nGROUND DETAILS:\nA colorful circular floral rangoli is visible on the street near the foreground, decorated with pink, orange, blue, yellow and green patterns.\nSmall traditional clay oil lamps glow along both sides of the market.\nSKY AND MAGICAL EFFECTS:\nGolden fireworks burst beautifully overhead in the dark evening sky.\nTiny glowing golden sparks and floating particles gently drift through the air.\nAdd a subtle atmospheric haze illuminated by warm market lights.\nCAMERA AND ACTION:\nStart with a full-body cinematic shot of the woman walking slowly and gracefully toward the camera through the festive market.\nShe maintains a gentle, confident smile and looks naturally toward the camera.\nHer saree pallu moves gently with her walking motion.\nThe camera smoothly tracks backward while gradually pushing closer toward her.\nTransition naturally from a full-body shot to a medium portrait shot.\nKeep the background shoppers moving naturally and the fireworks visible above the market.\nVISUAL STYLE:\nPhotorealistic Indian festive cinematography.\nRoyal traditional Indian fashion photography.\nWarm golden and amber lighting.\nRealistic silk fabric texture.\nHighly detailed embroidery.\nNatural facial expressions.\nShallow depth of field.\nBeautiful cinematic bokeh.\nProfessional DSLR quality.\nUltra-realistic 4K appearance.\nCONSISTENCY:\nMaintain the exact same face, navy-blue saree, gold border, bronze blouse, jewelry and hairstyle throughout the entire video.\nNo face morphing, no outfit changes, no extra limbs, no distorted hands, no artificial-looking skin, no cartoon effects."
-        }
-      ],
-      "categoryId": "diwali",
-      "imageUrl": "https://yourimageshare.com/ib/Hv2FM0J2Vl.png",
-      "videoUrl": "https://yourimageshare.com/ib/q3OffykeqV.mp4",
-      "tags": [
-        "Diwali",
-        "Saree",
-        "Bazaar",
-        "Fireworks",
-        "Festival",
-        "Cinematic"
-      ],
-      "difficulty": "beginner",
-      "isFeatured": false,
-      "views": 0,
-      "type": "video",
-      "assets": [
-        {
-          "title": "Reference photo",
-          "type": "image",
-          "url": "https://yourimageshare.com/ib/OreUdQU49h.png"
-        },
-        {
-          "title": "Sample video",
-          "type": "video",
-          "url": "https://yourimageshare.com/ib/q3OffykeqV.mp4"
-        }
-      ]
-    },
-    {
-      "id": "royal-temple-courtyard-golden-rangoli-diwali-video-prompt-for-boys",
-      "title": "Royal Temple Courtyard Golden Rangoli Diwali Video Prompt for Boys",
-      "description": "A vertical 9:16 cinematic Diwali video prompt that keeps the uploaded man's face identical: an emerald-green sherwani, a golden light ribbon drawing a rangoli mandala in a royal temple courtyard at night, and diyas lighting up.",
-      "content": "",
-      "prompts": [
-        {
-          "title": "Prompt 1 · Video",
-          "text": "Use my uploaded personal photograph as the ONLY identity reference. Recreate me as the main character, preserving my exact facial identity, face shape, hairstyle, skin tone, beard, moustache, and natural body proportions. Do not replace me with a generic model.\nScene: An ultra-realistic cinematic Indian royal temple courtyard at night.\nOutfit: A premium deep emerald-green traditional Indian sherwani with intricate silver floral embroidery, cream-colored churidar pants, and elegant traditional footwear.\nVideo sequence:\n\n1. Start with a full-body cinematic shot of me standing barefoot in the center of an ancient royal Indian temple courtyard at night.\n2. I slowly look down and extend my right hand forward. A small golden magical light appears in my palm.\n3. A glowing golden light ribbon emerges from my hand. I gracefully move my hand, guiding the ribbon downward toward the stone floor.\n4. The golden ribbon travels across the ground, drawing an intricate, symmetrical traditional Indian rangoli mandala with glowing golden patterns.\n5. As the rangoli completes, traditional oil lamps (diyas) surrounding the design gradually illuminate, creating a beautiful warm golden atmosphere.\n6. Transition smoothly into a cinematic medium close-up of me standing confidently beside the glowing rangoli, with a subtle smile and natural facial expression.\n\nEnvironment: Ancient intricately carved sandstone pillars, royal Indian temple architecture, dark blue night sky, detailed stone flooring, traditional diyas, warm golden illumination and atmospheric depth.\nCamera: Begin with a full-body wide-angle shot, followed by a slow cinematic dolly-in, subtle orbit movement, and a final medium close-up.\nVisual quality: Ultra-photorealistic, cinematic DSLR photography, realistic skin texture, detailed fabric embroidery, volumetric lighting, realistic shadows, golden particle effects, shallow depth of field, premium Indian festive atmosphere.\nImportant: Maintain consistent facial identity, outfit, hairstyle, and body proportions throughout every frame. Natural human movement, realistic hand anatomy, smooth transitions, no facial morphing, no extra fingers, no distorted body parts.\nFormat: Vertical 9:16, 4K cinematic quality, approximately 5–8 seconds."
-        }
-      ],
-      "categoryId": "diwali",
-      "imageUrl": "https://yourimageshare.com/ib/GR9Hh3Ty7m.png",
-      "videoUrl": "https://yourimageshare.com/ib/StNUNbjvPl.mp4",
-      "tags": [
-        "Diwali",
-        "Boys",
-        "Sherwani",
-        "Rangoli",
-        "Temple",
-        "Cinematic"
-      ],
-      "difficulty": "beginner",
-      "isFeatured": false,
-      "views": 0,
-      "type": "video",
-      "assets": [
-        {
-          "title": "Reference photo",
-          "type": "image",
-          "url": "https://yourimageshare.com/ib/XuBIfAjEfi.png"
-        },
-        {
-          "title": "Sample video",
-          "type": "video",
-          "url": "https://yourimageshare.com/ib/StNUNbjvPl.mp4"
-        }
-      ]
-    },
-    {
-      "id": "diwali-street-maroon-gold-saree-slow-motion-push-in-video-prompt",
-      "title": "Diwali Street Maroon & Gold Saree Slow-Motion Push-In Video Prompt",
-      "description": "A cinematic Diwali video prompt using a reference image: a maroon and gold embroidered saree on a heritage street with glowing diyas, marigold garlands, fireworks at twilight and a slow-motion push-in.",
-      "content": "",
-      "prompts": [
-        {
-          "title": "Prompt 1 · Video",
-          "text": "Cinematic medium shot of the person from the reference image, gracefully smiling warmly at the camera. The character is wearing an elegant maroon and gold embroidered saree with traditional jewelry and a delicate bindi. Set in the center of a historic traditional street lined with glowing earthen diyas and festive marigold floral garlands hanging from heritage buildings. In the background, family members and friends walk by joyfully, and celebratory fireworks bloom in the twilight sky. Smooth slow-motion camera push-in, warm festive lighting, high detail, photorealistic, 4k."
-        }
-      ],
-      "categoryId": "diwali",
-      "imageUrl": "https://yourimageshare.com/ib/W8y4lAayCi.png",
-      "videoUrl": "https://yourimageshare.com/ib/97T1qWeFmf.mp4",
-      "tags": [
-        "Diwali",
-        "Saree",
-        "Festival",
-        "Fireworks",
-        "Street",
-        "Cinematic"
-      ],
-      "difficulty": "beginner",
-      "isFeatured": false,
-      "views": 0,
-      "type": "video",
-      "assets": [
-        {
-          "title": "Sample video",
-          "type": "video",
-          "url": "https://yourimageshare.com/ib/97T1qWeFmf.mp4"
-        },
-        {
-          "title": "Reference photo",
-          "type": "image",
-          "url": "https://yourimageshare.com/ib/IexhsTDQa5.png"
-        },
-        {
-          "title": "Reference photo 2",
-          "type": "image",
-          "url": "https://yourimageshare.com/ib/df9Zyt7jiK.png"
-        }
-      ]
-    },
-    {
-      "id": "diwali-diya-lighting-ritual-saree-cinematic-video-prompt",
-      "title": "Diwali Diya Lighting Ritual Saree Cinematic Video Prompt",
-      "description": "A cinematic Diwali video prompt using a reference image: a woman in a vibrant saree kneels and lights a circle of diyas under soft fairy lights while the camera slowly pans around her.",
-      "content": "",
-      "prompts": [
-        {
-          "title": "Prompt 1 · Video",
-          "text": "“Cinematic medium shot of the person from the reference image,The character is wearing an vibrant saree is kneeling on the ground, carefully lighting a circle of small oil lamps (diyas) arranged around her. The warm glow illuminates her face and traditional attire. Soft fairy lights hang in the background, creating a serene and festive atmosphere. The camera slowly pans around her as she completes the circle.”\nCaptures a moment of quiet devotion and ritual—perfect for heartfelt Diwali wishes."
-        }
-      ],
-      "categoryId": "diwali",
-      "imageUrl": "https://yourimageshare.com/ib/6jI6QF1p2D.png",
-      "videoUrl": "https://yourimageshare.com/ib/5U9BhJuxiu.mp4",
-      "tags": [
-        "Diwali",
-        "Saree",
-        "Diya",
-        "Ritual",
-        "Festival",
-        "Cinematic"
-      ],
-      "difficulty": "beginner",
-      "isFeatured": false,
-      "views": 0,
-      "type": "video",
-      "assets": [
-        {
-          "title": "Sample video",
-          "type": "video",
-          "url": "https://yourimageshare.com/ib/5U9BhJuxiu.mp4"
-        },
-        {
-          "title": "sample photo",
-          "type": "image",
-          "url": "https://yourimageshare.com/ib/6jI6QF1p2D.png"
-        }
-      ]
-    },
-    {
-      "id": "diwali-anarkali-suit-diya-plate-dusk-cinematic-video-prompt",
-      "title": "Diwali Anarkali Suit Diya Plate at Dusk Cinematic Video Prompt",
-      "description": "A cinematic Diwali video prompt using a reference image: a woman in an Anarkali suit places diyas on the ground at dusk with fairy lights, a warm glow and a soft lens flare.",
-      "content": "",
-      "prompts": [
-        {
-          "title": "Prompt 1 · Video",
-          "text": "“the person from the reference image in a beautiful Anarkali suit stands at dusk, holding a plate full of diyas in her hands. She gently places one diya on the ground, then picks up another, her long hair blowing softly in the breeze. The background is filled with the warm glow of countless other diyas already lit on the ground, with strings of fairy lights hanging above. A soft lens flare enhances the nostalgic, festive mood.”\nJoyful and focused, ideal for a personal or family Diwali greeting."
-        }
-      ],
-      "categoryId": "diwali",
-      "imageUrl": "https://yourimageshare.com/ib/0udg1vThHI.png",
-      "videoUrl": "https://yourimageshare.com/ib/iiGz4DC9hk.mp4",
-      "tags": [
-        "Diwali",
-        "Anarkali",
-        "Diya",
-        "Festival",
-        "Dusk",
-        "Cinematic"
-      ],
-      "difficulty": "beginner",
-      "isFeatured": false,
-      "views": 0,
-      "type": "video",
-      "assets": [
-        {
-          "title": "Sample video",
-          "type": "video",
-          "url": "https://yourimageshare.com/ib/iiGz4DC9hk.mp4"
-        },
-        {
-          "title": "Reference photo",
-          "type": "image",
-          "url": "https://yourimageshare.com/ib/0udg1vThHI.png"
-        }
-      ]
-    },
-    {
-      "id": "diwali-couple-terrace-diya-circle-romantic-cinematic-video-prompt",
-      "title": "Diwali Couple Terrace Diya Circle Romantic Cinematic Video Prompt",
-      "description": "A cinematic Diwali couple video prompt using a reference image: a young couple in matching festive outfits kneel on a terrace, lighting a large circle of diyas under distant fireworks.",
-      "content": "",
-      "prompts": [
-        {
-          "title": "Prompt 1 · Video",
-          "text": "“A young couple, dressed in matching festive outfits from the reference image, are kneeling together on a terrace floor. They are arranging and lighting a large, intricate circle of diyas around them. The man holds a plate of unlit diyas while the woman lights each one with a gentle smile. Fireworks burst faintly in the night sky behind them, adding to the romantic and celebratory ambiance.”\nRomantic and collaborative—great for couples or newlyweds sharing their Diwali joy."
-        }
-      ],
-      "categoryId": "diwali",
-      "imageUrl": "https://yourimageshare.com/ib/fYhLXFWeRK.png",
-      "videoUrl": "https://yourimageshare.com/ib/SgyIfCWQ6O.mp4",
-      "tags": [
-        "Diwali",
-        "Couple",
-        "Diya",
-        "Romantic",
-        "Terrace",
-        "Cinematic"
-      ],
-      "difficulty": "beginner",
-      "isFeatured": false,
-      "views": 0,
-      "type": "video",
-      "assets": [
-        {
-          "title": "Sample video",
-          "type": "video",
-          "url": "https://yourimageshare.com/ib/SgyIfCWQ6O.mp4"
-        },
-        {
-          "title": "Reference photo",
-          "type": "image",
-          "url": "https://yourimageshare.com/ib/fYhLXFWeRK.png"
-        }
-      ]
-    },
-    {
-      "id": "diwali-family-diya-ring-togetherness-cinematic-video-prompt",
-      "title": "Diwali Family Diya Ring Togetherness Cinematic Video Prompt",
-      "description": "A cinematic Diwali family video prompt using a reference image: a family in colorful traditional clothes gathers around a large ring of diyas and lights them together under fairy lights and lanterns.",
-      "content": "",
-      "prompts": [
-        {
-          "title": "Prompt 1 · Video",
-          "text": "“A family from the reference image, dressed in colorful traditional clothes, gathers around a large ring of diyas they have placed on the ground. Each member holds a small diya in their hands, ready to light it. As they simultaneously light the lamps, their faces glow with happiness and warmth. Strings of fairy lights and lanterns illuminate the scene from above, capturing the essence of togetherness during Diwali.”\nLighthearted and communal—ideal for family messages or community celebrations."
-        }
-      ],
-      "categoryId": "diwali",
-      "imageUrl": "https://yourimageshare.com/ib/mYT59hUoXz.png",
-      "videoUrl": "https://yourimageshare.com/ib/VRiFKQ9utP.mp4",
-      "tags": [
-        "Diwali",
-        "Family",
-        "Diya",
-        "Festival",
-        "Togetherness",
-        "Cinematic"
-      ],
-      "difficulty": "beginner",
-      "isFeatured": false,
-      "views": 0,
-      "type": "video",
-      "assets": [
-        {
-          "title": "Sample video",
-          "type": "video",
-          "url": "https://yourimageshare.com/ib/VRiFKQ9utP.mp4"
-        },
-        {
-          "title": "Reference photo",
-          "type": "image",
-          "url": "https://yourimageshare.com/ib/mYT59hUoXz.png"
-        }
-      ]
-    },
-    {
-      "id": "diwali-yellow-lehenga-devotional-diyas-close-up-cinematic-video-prompt",
-      "title": "Diwali Yellow Lehenga Devotional Diyas Close-Up Cinematic Video Prompt",
-      "description": "A cinematic Diwali video prompt: a young woman in a bright yellow lehenga sits cross-legged holding lit diyas in cupped hands, with a softly blurred background and a close focus on her hands and the flickering flames.",
-      "content": "",
-      "prompts": [
-        {
-          "title": "Prompt 1 · Video",
-          "text": "“A young woman from the reference image in a bright yellow lehenga sits cross-legged on the floor, her hands cupped together, holding several small, lit diyas. Her expression is serene and devotional as she gazes at the flames. The background is softly blurred, filled with the bokeh of distant diyas and a subtle outline of a traditional idol, creating a magical, ethereal glow. The camera focuses on her hands and the flickering flames.”\nSpiritual and intimate—perfect for conveying deep blessings and gratitude."
-        }
-      ],
-      "categoryId": "diwali",
-      "imageUrl": "https://yourimageshare.com/ib/2NqNVeQMax.png",
-      "videoUrl": "https://yourimageshare.com/ib/ikv3fvNmPE.mp4",
-      "tags": [
-        "Diwali",
-        "Lehenga",
-        "Diya",
-        "Devotional",
-        "Festival",
-        "Cinematic"
-      ],
-      "difficulty": "beginner",
-      "isFeatured": false,
-      "views": 0,
-      "type": "video",
-      "assets": [
-        {
-          "title": "Sample video",
-          "type": "video",
-          "url": "https://yourimageshare.com/ib/ikv3fvNmPE.mp4"
-        },
-        {
-          "title": "Reference photo",
-          "type": "image",
-          "url": "https://yourimageshare.com/ib/2NqNVeQMax.png"
-        }
-      ]
-    },
-    {
-      "id": "diwali-sequined-lehenga-high-rise-balcony-diya-circle-cinematic-video-prompt",
-      "title": "Diwali Sequined Lehenga High-Rise Balcony Diya Circle Cinematic Video Prompt",
-      "description": "A cinematic Diwali video prompt using a reference image: a young woman in a modern sequined lehenga lights a circle of diyas on a high-rise balcony with a glowing city skyline, LED fairy lights and fireworks.",
-      "content": "",
-      "prompts": [
-        {
-          "title": "Prompt 1 · Video",
-          "text": "“A young woman using a reference image in a modern, sequined lehenga stands on a high-rise balcony, city skyline glowing behind her. She is carefully placing and lighting a circle of diyas on the floor around her feet. The LED fairy lights and fireworks in the background blend tradition with modernity. The shot is cinematic, with a glossy magazine-style look, focusing on her graceful movements and the warm glow of the lamps.”\nStylish and contemporary—great for influencers or brands targeting a younger audience."
-        }
-      ],
-      "categoryId": "diwali",
-      "imageUrl": "https://yourimageshare.com/ib/xGbJfr246D.png",
-      "videoUrl": "https://yourimageshare.com/ib/P2r3Gk7DbA.mp4",
-      "tags": [
-        "Diwali",
-        "Lehenga",
-        "Diya",
-        "Balcony",
-        "Modern",
-        "Cinematic"
-      ],
-      "difficulty": "beginner",
-      "isFeatured": false,
-      "views": 0,
-      "type": "video",
-      "assets": [
-        {
-          "title": "Sample video",
-          "type": "video",
-          "url": "https://yourimageshare.com/ib/P2r3Gk7DbA.mp4"
-        },
-        {
-          "title": "Reference photo",
-          "type": "image",
-          "url": "https://yourimageshare.com/ib/xGbJfr246D.png"
-        }
-      ]
-    },
-    {
-      "id": "retro-90s-diwali-white-lehenga-diya-circle-portrait-video-prompt",
-      "title": "Retro 90s Diwali White Lehenga Diya Circle Portrait Video Prompt",
-      "description": "A retro 4K Diwali portrait video prompt using a reference image: a girl in a white lehenga with jewelry and henna stands inside a circle of lit diyas, with a warm glow, soft bokeh and a nostalgic grainy 90s look.",
-      "content": "",
-      "prompts": [
-        {
-          "title": "Prompt 1 · Video",
-          "text": "“Create a stunning retro 4K professional Diwali portrait of a girl using a reference image. She is dressed in a traditional white lehenga with charm jewelry and henna, standing amidst a circle of lit diyas on the ground. The warm glow of the lamps illuminates her face as she gently touches one of the lamps. The vibrant pink and gold tones of the outfit reflect the light, and the background includes soft bokeh effects from distant lights. Style: nostalgic 90s aesthetic with a slightly grainy texture.”\nArtistic and nostalgic—celebrates Diwali’s timeless traditions with a vintage feel."
-        }
-      ],
-      "categoryId": "diwali",
-      "imageUrl": "https://yourimageshare.com/ib/b4QOnAOULc.png",
-      "videoUrl": "https://yourimageshare.com/ib/7yuLfwhkLu.mp4",
-      "tags": [
-        "Diwali",
-        "Retro",
-        "90s",
-        "Lehenga",
-        "Diya",
-        "Portrait"
-      ],
-      "difficulty": "beginner",
-      "isFeatured": false,
-      "views": 0,
-      "type": "video",
-      "assets": [
-        {
-          "title": "Sample video",
-          "type": "video",
-          "url": "https://yourimageshare.com/ib/7yuLfwhkLu.mp4"
-        },
-        {
-          "title": "Reference photo",
-          "type": "image",
-          "url": "https://yourimageshare.com/ib/b4QOnAOULc.png"
-        }
-      ]
-    },
-    {
-      "id": "diwali-cream-kurta-rooftop-terrace-diya-circle-cinematic-video-prompt-for-boys",
-      "title": "Diwali Cream Kurta Rooftop Terrace Diya Circle Cinematic Video Prompt for Boys",
-      "description": "A cinematic Diwali video prompt using a reference image with the face kept unchanged: a man in a cream kurta lights a circle of diyas on a modern rooftop terrace at night, with fireworks, fairy lights and glowing rangoli patterns.",
-      "content": "",
-      "prompts": [
-        {
-          "title": "Prompt 1 · Video",
-          "text": "“Do not alter the face  using a reference image. A man in a cream kurta stands on a modern rooftop terrace under the night sky. He is bending down to light a circle of diyas he has arranged on the floor. The background is filled with fireworks, fairy lights, and glowing rangoli patterns. A single diya flickers gently in his hand as he places it down, casting warm golden highlights. Shot in DSLR-style sharpness, 4K cinematic effect.”\nGrand and personal—combines the intimacy of the ritual with the grandeur of the festival."
-        }
-      ],
-      "categoryId": "diwali",
-      "imageUrl": "https://yourimageshare.com/ib/54RlMM8Twk.png",
-      "videoUrl": "https://yourimageshare.com/ib/QjyAGQLjH6.mp4",
-      "tags": [
-        "Diwali",
-        "Boys",
-        "Kurta",
-        "Diya",
-        "Rooftop",
-        "Cinematic"
-      ],
-      "difficulty": "beginner",
-      "isFeatured": false,
-      "views": 0,
-      "type": "video",
-      "assets": [
-        {
-          "title": "Sample video",
-          "type": "video",
-          "url": "https://yourimageshare.com/ib/QjyAGQLjH6.mp4"
-        },
-        {
-          "title": "Reference photo",
-          "type": "image",
-          "url": "https://yourimageshare.com/ib/54RlMM8Twk.png"
         }
       ]
     },
@@ -4115,74 +2590,6 @@
       ]
     },
     {
-      "id": "young-couple-diwali-night-rooftop-ledge-diyas-fireworks-candid-portrait-image-prompt",
-      "title": "Young Couple Diwali Night Rooftop Portrait Image Prompt – Diyas, Fairy Lights & Golden Fireworks",
-      "description": "A candid 9:16 Diwali night portrait prompt that keeps both uploaded faces identical: a young couple sits close on a concrete rooftop ledge lined with glowing diyas, he in a striped cream knit sweater, she in a crimson-maroon zari ethnic outfit, with festive string lights and golden-green fireworks behind them.",
-      "content": "",
-      "prompts": [
-        {
-          "title": "Prompt 1 · Image",
-          "text": "A candid, festive nighttime portrait of a young couple sitting closely together on a weathered concrete rooftop ledge, capturing an intimate, joyous Diwali atmosphere.\nThe boy on the left sits leaning slightly forward with his hands relaxed and clasped between his knees, while the girl on the right leans affectionately against his shoulder, her left hand gently resting on his arm, both sharing a warm, soft smile directed at the lens.\nIMPORTANT: Flawlessly map the bone structure, eye shape, and authentic skin undertones from the uploaded portrait onto both subjects, ensuring their true facial identities and unique facial contours are seamlessly preserved.\nThe boy is dressed in a chunky cream-colored knit sweater featuring bold, horizontal maroon stripes, layered over a crisp beige collared shirt, paired with dark trousers and white sneakers. The girl wears a rich crimson-maroon traditional ethnic outfit heavily embellished with intricate gold zari embroidery, draped with a sheer cream chiffon dupatta featuring fine gold motifs and a matching embroidered border, a classic watch resting on her left wrist.\nThey are seated on a raw concrete parapet adorned with glowing terracotta oil diyas casting a warm, flickering rim light. To the far left, a lush green climbing vine trails down the wall.\nThe deep night background is alive with neighboring urban rooftops draped in colorful festive string lights of purple, white, and warm yellow, while spectacular golden and green fireworks explode in the dark sky above.\nShot on a 50mm f/1.8 prime lens, the optical depth of field creates a beautiful cinematic bokeh in the distant city lights and fireworks, while keeping the couple's tactile fabric textures and faces sharply in focus under the ambient, warm volumetric haze of the festive night. --ar 9:16"
-        }
-      ],
-      "categoryId": "couple",
-      "imageUrl": "https://emojora.com/uploads/prompts/1793800893_6aeb3abd54c93.webp",
-      "tags": [
-        "Couple",
-        "Diwali",
-        "Rooftop",
-        "Diyas",
-        "Fireworks",
-        "Candid Portrait",
-        "Vertical"
-      ],
-      "difficulty": "beginner",
-      "isFeatured": false,
-      "views": 0,
-      "type": "image",
-      "assets": [
-        {
-          "title": "Sample image",
-          "type": "image",
-          "url": "https://emojora.com/uploads/prompts/1793800893_6aeb3abd54c93.webp"
-        }
-      ]
-    },
-    {
-      "id": "young-couple-diwali-street-walking-hand-in-hand-red-kurta-lehenga-choli-fountain-firecrackers-happy-diwali-text-image-prompt",
-      "title": "Couple Walking Hand in Hand Diwali Street Image Prompt – Red Kurta, Mirror-Work Lehenga & 'Happy Diwali' Text",
-      "description": "A cinematic 3:4 Diwali street portrait prompt that keeps both uploaded faces identical: a young couple walks toward the camera holding hands and blazing fountain firecrackers, he in a red kurta with black sunglasses, she in a mirror-work lehenga choli, with festival bokeh, fireworks and a 3D golden 'Happy Diwali' title at the top.",
-      "content": "",
-      "prompts": [
-        {
-          "title": "Prompt 1 · Image",
-          "text": "IMPORTANT: Flawlessly map the facial likeness, bone structure, and authentic skin tone from the uploaded portraits onto the young couple starring in this cinematic, festive Diwali street scene. Preserve both true facial identities.\nThe couple is captured mid-stride, walking confidently forward toward the camera while holding hands. The man on the left exudes a cool, relaxed demeanor, looking straight ahead while wearing a vibrant, solid red full-sleeved kurta with slightly rolled-up sleeves, crisp white straight pants, white sneakers, and bold black square sunglasses. The woman on the right radiates joy, flashing a bright, natural smile as she looks affectionately toward him.\nShe is dressed in an ornate, traditional lehenga choli; the blouse and draped dupatta are black with intricate red and white mirror-work embroidery, flowing into a voluminous skirt that transitions from bright yellow-orange to deep red with dense, traditional geometric patterns. She wears silver jhumka earrings and a small bindi.\nThey each hold a blazing firecracker fountain in their outer hands (his right hand and her left hand), shooting bright golden sparks. They are walking on a textured, paved street scattered with red firecracker wrappers, illuminated by the warm, atmospheric glow of ground-level sparkler fountains lining their path.\nThe beautifully blurred background features a lively, illuminated street festival environment with strings of warm yellow bokeh lights and vibrant magenta and yellow fireworks bursting in the twilight sky.\nPositioned prominently at the top center of the composition is stylized festive text. Render the inscription precisely as \"Happy Diwali\" in the original script, where \"Happy\" is in a smaller yellow cursive font above the word \"Diwali\", which appears in a massive, bold, cursive 3D golden-yellow font with a dark outline, adorned with two small glowing diyas on either side and golden starburst graphics.\nCinematic 85mm f/1.4 lens perspective, vivid warm color grading, photorealistic 8k render, rich fabric textures, highly detailed bokeh, festive editorial photography, award-winning lighting. --ar 3:4"
-        }
-      ],
-      "categoryId": "couple",
-      "imageUrl": "https://emojora.com/uploads/prompts/1793453118_6ae5ec3e910ac.webp",
-      "tags": [
-        "Couple",
-        "Diwali",
-        "Street Festival",
-        "Firecracker Fountain",
-        "Lehenga Choli",
-        "Happy Diwali Text",
-        "Cinematic"
-      ],
-      "difficulty": "beginner",
-      "isFeatured": false,
-      "views": 0,
-      "type": "image",
-      "assets": [
-        {
-          "title": "Sample image",
-          "type": "image",
-          "url": "https://emojora.com/uploads/prompts/1793453118_6ae5ec3e910ac.webp"
-        }
-      ]
-    },
-    {
       "id": "surreal-couple-heart-shaped-tree-trunk-window-red-outfits-garden-bougainvillea-image-prompt",
       "title": "Surreal Couple Heart-Shaped Tree Window Image Prompt – Red Shirt, Red Sari & Bougainvillea Garden",
       "description": "A hyper-saturated surreal romantic composite prompt that keeps both uploaded faces identical: a couple stands on either side of a huge tree trunk with a carved heart-shaped window that frames a second portrait of them in matching red outfits, in a sunlit garden with pink bougainvillea.",
@@ -4247,40 +2654,6 @@
           "title": "Sample image",
           "type": "image",
           "url": "https://emojora.com/uploads/prompts/1792758697_6adb53a9ec10c.webp"
-        }
-      ]
-    },
-    {
-      "id": "couple-wet-balcony-diwali-night-sparkler-heart-diyas-lanterns-happy-diwali-chalkboard-image-prompt",
-      "title": "Couple Sparkler Heart Diwali Balcony Image Prompt – Wet Reflections, Diyas & 'Happy Diwali' Chalkboard",
-      "description": "A cinematic 9:16 Diwali night portrait prompt that keeps the uploaded faces identical: a couple on a wet balcony gaze into each other's eyes while drawing a glowing sparkler heart in the air, with diyas, lanterns, rose petals, a 'Happy Diwali' chalkboard, fairy lights and red and gold fireworks.",
-      "content": "",
-      "prompts": [
-        {
-          "title": "Prompt 1 · Image",
-          "text": "A cinematic night portrait of a romantic couple on a wet balcony, gazing intimately into each other's eyes while raising their arms to draw a massive, glowing sparkler heart in the air.\nIMPORTANT: Faithfully transfer the subject's exact facial features, skin pores, and authentic likeness from the reference image into both individuals. Do not change their facial structure, eyes, nose, lips, skin tone, age, or hairstyle. They must clearly look like the same people.\nThe man wears a black button-down shirt, khaki cargo pants, and white sneakers, while the woman wears a black Anarkali suit with silver floral embroidery, a sheer dupatta, white lace palazzos, and embroidered juttis, lifting one heel backward.\nThe wet floor reflects warm terracotta diyas, vintage metal lanterns, red rose petals, and a rustic wooden chalkboard sign explicitly reading \"Happy Diwali\" with a drawn chalk heart.\nWarm fairy lights wrap the railing behind them against a deep night sky erupting with red and gold fireworks and soft atmospheric smoke.\nShot with an 85mm prime lens at f/1.4 for deep spatial separation and rich optical bokeh. --ar 9:16"
-        }
-      ],
-      "categoryId": "couple",
-      "imageUrl": "https://emojora.com/uploads/prompts/1793764039_6aeaaac7533d1.webp",
-      "tags": [
-        "Couple",
-        "Diwali",
-        "Sparkler Heart",
-        "Balcony",
-        "Diyas",
-        "Fireworks",
-        "Vertical"
-      ],
-      "difficulty": "beginner",
-      "isFeatured": false,
-      "views": 0,
-      "type": "image",
-      "assets": [
-        {
-          "title": "Sample image",
-          "type": "image",
-          "url": "https://emojora.com/uploads/prompts/1793764039_6aeaaac7533d1.webp"
         }
       ]
     },
@@ -4519,50 +2892,6 @@
           "title": "Sample image",
           "type": "image",
           "url": "https://emojora.com/uploads/prompts/1792672037_6ada012536918.webp"
-        }
-      ]
-    },
-    {
-      "id": "ghibli-style-character-transformation-and-diwali-sparklers-couple-3d-video-prompts",
-      "title": "Ghibli Character Transformation & Diwali Sparklers Couple 3D Video Prompts",
-      "description": "A two-step prompt set: first turn the uploaded photo into a Studio Ghibli-inspired anime character that keeps the face recognizable, then a vertical 9:16 3D animated Diwali video of a boy and girl lighting sparklers on a decorated patio with diyas, rangoli and fireworks.",
-      "content": "",
-      "prompts": [
-        {
-          "title": "Prompt 1 · Image",
-          "text": "Transform the uploaded photo into a beautiful Studio Ghibli-inspired anime character.\nIdentity preservation:\n- Keep the original facial features and face shape recognizable.\n- Preserve the hairstyle, hair length, skin tone, eyes, and natural expression.\n- Make sure the character still looks like the person in the photo.\nArt style:\n- Hand-painted Japanese anime aesthetic.\n- Soft watercolor textures.\n- Warm cinematic lighting.\n- Beautiful expressive eyes.\n- Delicate linework and smooth shading.\n- Dreamy, magical atmosphere.\n- Rich but natural colors.\nQuality: Highly detailed, polished anime illustration, beautiful background, professional animation-film aesthetic, 4K quality.\nDo not change the identity, hairstyle, outfit, or pose unless necessary for the artistic transformation."
-        },
-        {
-          "title": "Prompt 2 · Video",
-          "text": "Vertical 9:16 high-quality 3D animated video of a young boy and girl joyfully lighting sparklers and firecrackers on a decorated patio. The boy wears a blue hoodie and white sneakers, and the girl wears a purple traditional Indian outfit with gold embroidery, jewelry, and a bindi. They smile warmly and make eye contact, subtly lip-syncing to a romantic background melody.\nThe camera alternates between wide shots of them crouching near glowing flower-pot crackers and intimate close-ups of their faces illuminated by the sparks.\nThe festive night environment features a multi-story house draped in warm string lights, traditional oil lamps (diyas), and a colorful rangoli on the ground, with vibrant fireworks exploding in the dark sky.\nCinematic, warm, festive lighting, highly detailed. No on-screen text or subtitles."
-        }
-      ],
-      "categoryId": "couple",
-      "imageUrl": "https://yourimageshare.com/ib/8ob61u0vcT.png",
-      "videoUrl": "https://yourimageshare.com/ib/SKoa5TEa5C.mp4",
-      "tags": [
-        "Diwali",
-        "Ghibli",
-        "Anime",
-        "Sparklers",
-        "Couple",
-        "3D Animation",
-        "Vertical Video"
-      ],
-      "difficulty": "beginner",
-      "isFeatured": false,
-      "views": 0,
-      "type": "video",
-      "assets": [
-        {
-          "title": "Sample image",
-          "type": "image",
-          "url": "https://yourimageshare.com/ib/X8C1HcsQoG.png"
-        },
-        {
-          "title": "Sample video",
-          "type": "video",
-          "url": "https://yourimageshare.com/ib/SKoa5TEa5C.mp4"
         }
       ]
     },
@@ -5041,6 +3370,416 @@
           "title": "Sample video",
           "type": "video",
           "url": "https://emojora.com/uploads/prompts/1791182569_6ac346e9ceb7e.mp4"
+        }
+      ]
+    },
+    {
+      "id": "goodbye-2026-welcome-2027-new-beginning-photo-editing-prompts",
+      "title": "Goodbye 2026, Welcome 2027 – New Beginning AI Photo Editing Prompts for Boys & Girls",
+      "description": "Celebrate the end of 2026 and welcome 2027 with a cinematic sunrise photoshoot. Add your own face to a beautiful misty hilltop background featuring golden sunrise lighting and '365/365 GOOD BYE 2026, A NEW BEGINNING 2027' text. Includes separate realistic photo editing prompts for boys and girls while preserving your original facial identity and the background design.",
+      "content": "",
+      "prompts": [
+        {
+          "title": "Prompt 1 · Boys Image",
+          "text": "I am uploading two images. Image 1 is my photo. Image 2 is a sunrise background with misty hills and the year text \"365/365 GOOD BYE 2026, A NEW BEGINNING 2027\".\n\nPlace me into Image 2 so it looks like I was really standing there when this photo was clicked.\n\nFace: keep my face exactly like Image 1. Same facial features, skin tone, hairline and expression. Do not make me look fairer, thinner or younger. It must clearly be me.\n\nPose and outfit: full body shot, standing in the center on the grassy hilltop. Body facing the camera, head turned to my left, looking back over my shoulder. Right hand resting on my waist, left arm relaxed. Wearing a light blue thin striped shirt with sleeves folded to the elbow and top two buttons open, loose white wide leg trousers, chunky white sneakers, black sunglasses and a silver wrist watch. Soft, slightly messy curly hair.\n\nSize and position: my feet stand on the grass near the bottom of the frame and the top of my head stays just below the sun. I should look like a normal sized person for this landscape, not too big and not too small. Keep the same low camera angle as the background.\n\nLight: warm golden sunrise light from behind on the right side, a soft glow on my hair and shoulders, gentle shadows on the front of my body and a light shadow on the grass under my feet. Match the warm, hazy colour of the background so I blend in naturally.\n\nDo not change anything in Image 2. The sky, sun, hills, trees, the year text and the emojis must stay exactly the same and in the same place. Do not add any new text or objects.\n\nOutput: realistic photo, ultra sharp and high detail, 3:4 portrait ratio."
+        },
+        {
+          "title": "Prompt 2 · Girls Image",
+          "text": "I am uploading two images. Image 1 is my photo. Image 2 is a sunrise background with misty hills and the year text \"365/365 GOOD BYE 2026, A NEW BEGINNING 2027\".\n\nPlace me into Image 2 so it looks like I was really standing there when this photo was clicked.\n\nFace: keep my face exactly like Image 1. Same facial features, skin tone, hairline and expression. Do not make me look fairer, thinner or younger. It must clearly be me.\n\nPose and outfit: full body shot, walking slowly towards the camera in the center of the grassy hilltop, slightly to the left of the sun. Head tilted down, eyes looking at the ground with a soft shy smile. Both hands lightly holding the waist of my jeans. Long straight black hair flowing to one side in the wind. Wearing a cream ribbed long sleeve crop cardigan with small buttons, grey washed high waist wide leg jeans, white sneakers and a black and white shoulder bag strap across one shoulder.\n\nSize and position: my feet stand on the grass near the bottom of the frame and the top of my head stays just below the sun. I should look like a normal sized person for this landscape, not too big and not too small. Keep the same low camera angle as the background.\n\nLight: warm golden sunrise light from behind, a soft glow on my hair edges and shoulders, gentle shadows on the front of my body and a light shadow on the grass under my feet. Match the warm, hazy colour of the background so I blend in naturally.\n\nDo not change anything in Image 2. The sky, sun, hills, trees, the year text and the emojis must stay exactly the same and in the same place. Do not add any new text or objects.\n\nOutput: realistic photo, ultra sharp and high detail, 3:4 portrait ratio."
+        }
+      ],
+      "categoryId": "newyear",
+      "imageUrl": "https://promptpin.in/wp-content/uploads/2026/11/2026-goodbye-2027-new-beginning-photo-editing-prompt-576x1024.jpg",
+      "tags": [
+        "Goodbye 2026",
+        "Welcome 2027",
+        "New Year 2027",
+        "New Beginning",
+        "Boys Photo Editing",
+        "Girls Photo Editing",
+        "Sunrise Photography",
+        "AI Photo Editing",
+        "Misty Hills",
+        "New Year Prompts"
+      ],
+      "difficulty": "beginner",
+      "isFeatured": false,
+      "views": 0,
+      "type": "image",
+      "assets": [
+        {
+          "title": "Sample image",
+          "type": "image",
+          "url": "https://promptpin.in/wp-content/uploads/2026/11/2026-goodbye-2027-new-beginning-photo-editing-prompt-576x1024.jpg"
+        },
+        {
+          "title": "Boy reference image",
+          "type": "image",
+          "url": "https://promptpin.in/wp-content/uploads/2026/11/2026-goodbye-2027-photo-edit-boy.jpg"
+        },
+        {
+          "title": "Girl reference image",
+          "type": "image",
+          "url": "https://promptpin.in/wp-content/uploads/2026/11/2026-goodbye-2027-photo-edit-girl.jpg"
+        },
+        {
+          "title": "Background image",
+          "type": "image",
+          "url": "https://promptpin.in/wp-content/uploads/2026/11/2026-goodbye-2027-new-beginning-background.jpg"
+        }
+      ]
+    },
+    {
+      "id": "new-year-2027-sunset-boat-boy-ai-photo-editing-prompt",
+      "title": "New Year 2027 AI Photo Editing Prompt – Sunset Boat Photoshoot for Boys",
+      "description": "Welcome 2027 with a stunning cinematic sunset boat photoshoot. Transform your uploaded photo into an ultra-realistic full-body portrait on a blue wooden boat with bright red railings, golden ocean reflections, and stylish casual fashion. Features a unique 365/365 New Year typography design while preserving your original face and identity.",
+      "content": "",
+      "prompts": [
+        {
+          "title": "Prompt 1 · Image",
+          "text": "Use my uploaded photo as the exact face and identity reference. Create an ultra-realistic full-body photograph of me standing on the front deck of a blue wooden boat with bright red railings, surrounded by the ocean during a beautiful golden sunset.\n\nFace & Identity: Preserve my exact facial identity from the uploaded reference photo, including facial structure, eyes, nose, lips, skin tone, hairstyle, and natural expression. Do not beautify, redesign, or replace my face.\n\nOutfit: I am wearing a loose sky-blue shirt, wide-leg black jeans, red sandals, a wristwatch, and black sunglasses.\n\nBody & Appearance: Keep my body healthy, naturally fit, and well-proportioned — NOT skinny or overly slim. Maintain realistic human proportions.\n\nPose: Stand casually on the front deck of the boat with one hand in my pocket, looking towards the left. Capture my complete body, including both feet.\n\nBackground & Environment: Surround the boat with a beautiful open ocean during golden sunset. Include distant boats, exactly three flying birds in the sky, and beautiful golden sunlight reflecting across the water. The blue wooden boat must have bright red railings.\n\nTypography: At the top of the image, add bold black typography with the following text and arrangement:\n- \"365/365\"\n- \"2026\" with an overlapping \"7\" to create a New Year transition effect.\n- \"THE JOURNEY BEGINS\"\nKeep the typography stylish, clearly readable, and integrated into the composition without covering my face.\n\nLighting & Photography: Cinematic DSLR photography, natural skin texture, realistic golden-hour lighting, sharp details, beautiful ocean reflections, premium color grading, realistic shadows, and professional fashion editorial photography.\n\nComposition: Vertical portrait framing, full-body shot, subject clearly visible on the boat deck, balanced typography at the top, cinematic sunset atmosphere.\n\nQUALITY: Ultra-realistic 4K, professional photography, natural body proportions, highly detailed textures.\n\nNEGATIVE PROMPT: Different face, identity change, face distortion, skinny body, unnatural proportions, extra fingers, deformed hands, duplicate people, incorrect boat structure, missing red railings, extra birds, blurry details, cartoon style, anime, illustration, incorrect typography, misspelled text, watermark."
+        }
+      ],
+      "categoryId": "newyear",
+      "imageUrl": "https://promptpin.in/promptpin-images/new-year-2027-sunset-boat-boy-ai-photo-prompt.webp",
+      "tags": [
+        "New Year 2027",
+        "Goodbye 2026",
+        "The Journey Begins",
+        "Boys Photo Editing",
+        "Sunset Photography",
+        "Boat Photoshoot",
+        "Ocean Photography",
+        "AI Photo Prompt",
+        "Cinematic Portrait",
+        "New Year Photoshoot"
+      ],
+      "difficulty": "beginner",
+      "isFeatured": false,
+      "views": 0,
+      "type": "image",
+      "assets": [
+        {
+          "title": "Sample image",
+          "type": "image",
+          "url": "https://promptpin.in/promptpin-images/new-year-2027-sunset-boat-boy-ai-photo-prompt.webp"
+        }
+      ]
+    },
+    {
+      "id": "luxurious-new-year-2027-silver-sequin-gown-woman-ai-photo-prompt",
+      "title": "Luxury New Year 2027 Photoshoot – Silver Sequin Gown & Disco Ball AI Photo Editing Prompt for Girls",
+      "description": "Create a glamorous luxury New Year celebration portrait featuring an elegant woman in a stunning silver sequin evening gown surrounded by oversized mirrored disco spheres and illuminated 2026 metallic balloons. A sophisticated midnight photoshoot with reflective glass flooring, cinematic silver lighting, and high-fashion editorial aesthetics.",
+      "content": "",
+      "prompts": [
+        {
+          "title": "Prompt 1 · Image",
+          "text": "Edit this image to feature a sophisticated woman in a luxurious New Year 2027 celebration scene.\n\nPose & Composition: She sits gracefully among oversized mirrored disco spheres, body angled sideways with a gentle twist at the waist. One hand rests delicately on a reflective surface, the other relaxed along her leg. Her head turns back over the shoulder with a poised, celebratory gaze toward the viewer. Her posture is elegant yet relaxed, with heels pointed slightly outward.\n\nOutfit: She wears a sleek silver sequin evening gown with a low-back silhouette and delicate straps. The fabric cascades smoothly and catches light with every movement.\n\nHair & Makeup: Long straight or softly waved hair is tucked neatly behind one shoulder. Makeup is glamorous but refined, featuring defined eyes, luminous skin, and a muted rose or nude lip.\n\nBackground & Decorations: Metallic balloons forming \"2026\" float softly illuminated behind her against a dark velvety backdrop. Place oversized mirrored disco spheres around her. The polished glass floor reflects light like a mirror, enhancing the midnight glamour.\n\nLighting & Atmosphere: Use soft studio lighting with silver highlights and subtle bokeh sparkles drifting through the air. Create a luxurious New Year celebration atmosphere with beautiful reflections and sophisticated shadows.\n\nColor Palette: Cool-toned silver, charcoal, moonlight white, with champagne glow accents.\n\nPhotography Style: High-fashion editorial photography, crisp focus on the subject, softened background, realistic skin texture, detailed sequin fabric, cinematic composition, premium studio photography.\n\nOutput: Ultra-realistic, high-resolution luxury New Year 2026 portrait with elegant styling and professional color grading.\n\nNEGATIVE PROMPT: Cartoon, anime, illustration, low resolution, blurry face, distorted body, unnatural pose, extra fingers, deformed hands, duplicate limbs, poorly rendered gown, incorrect balloon text, misspelled 2026, harsh lighting, overexposed skin, watermark, unwanted text."
+        }
+      ],
+      "categoryId": "newyear",
+      "imageUrl": "https://promptpin.in/promptpin-images/1767041294228-72z4tzcl7ag.jpeg",
+      "tags": [
+        "New Year 2027",
+        "New Year Photoshoot",
+        "Girls Photo Editing",
+        "Silver Sequin Gown",
+        "Luxury Photoshoot",
+        "Disco Ball Photography",
+        "2026 Celebration",
+        "Glamorous Portrait",
+        "AI Photo Editing",
+        "Fashion Editorial"
+      ],
+      "difficulty": "beginner",
+      "isFeatured": false,
+      "views": 0,
+      "type": "image",
+      "assets": [
+        {
+          "title": "Sample image",
+          "type": "image",
+          "url": "https://promptpin.in/promptpin-images/1767041294228-72z4tzcl7ag.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "happy-new-year-2027-stylish-girl-grassy-hilltop-ai-photo-prompt",
+      "title": "Happy New Year 2027 – Stylish Girl Walking on Grassy Hill AI Photo Editing Prompt",
+      "description": "Create a stunning cinematic New Year 2027 portrait featuring a stylish young woman walking confidently across a beautiful grassy hill. Capture a natural walking pose, voluminous wavy hair flowing in the breeze, fashionable aviator sunglasses, and elegant casual styling. Perfect for a premium outdoor New Year photoshoot with realistic golden sunlight and editorial photography aesthetics.",
+      "content": "",
+      "prompts": [
+        {
+          "title": "Prompt 1 · Image",
+          "text": "Create a photorealistic, cinematic outdoor portrait of a stylish young woman walking across a grassy hillside.\n\nComposition & Camera Angle: Capture a medium full-body view from a slightly low angle to create a confident, empowering look. Show her natural walking motion with a fluid, organic posture.\n\nAppearance & Hair: The woman has long, wavy, voluminous hair flowing naturally in the breeze. She wears stylish aviator sunglasses and maintains a confident, determined, and attractive gaze.\n\nFace & Identity: If an uploaded reference photo is provided, preserve the woman's exact facial identity, facial features, skin tone, and natural appearance. Do not replace or unnecessarily alter her face.\n\nOutfit & Styling: Dress her in a stylish deep-toned button-down shirt with a refined, fashionable look. Keep the styling elegant and natural, suitable for a premium outdoor editorial photoshoot.\n\nPose: She is walking naturally across the grassy hillside with confident body language. Her hair and clothing move gently with the breeze, creating a realistic and organic walking moment.\n\nBackground & Environment: A beautiful open grassy hillside with natural outdoor surroundings and soft atmospheric depth. Capture the peaceful yet empowering feeling of a fresh New Year beginning.\n\nLighting: Warm, shimmering golden sunlight illuminates the scene, creating natural highlights on her hair and outfit with soft realistic shadows.\n\nCamera Settings & Photography: Professional DSLR photography, 50mm lens, f/2.8 aperture, ISO 100, 1/1000s shutter speed, shallow depth of field, crisp subject focus, realistic skin texture, and beautifully balanced exposure.\n\nPhotography Style: Ultra-detailed photorealism, premium fashion editorial photography, cinematic composition, natural colors, realistic lighting, and high-end professional photography.\n\nOutput: Ultra-realistic, high-resolution vertical portrait suitable for a Happy New Year 2027 photoshoot.\n\nNEGATIVE PROMPT: Different face, identity change, distorted facial features, unrealistic skin, unnatural body proportions, skinny appearance, extra fingers, deformed hands, duplicate limbs, stiff walking pose, cartoon, anime, illustration, blurry face, low resolution, oversaturated colors, watermark, unwanted text."
+        }
+      ],
+      "categoryId": "newyear",
+      "imageUrl": "https://rajaneditz.com/wp-content/uploads/2026/11/Happy-New-Year-2027-AI-Photo-Editing-Prompt-Girls.webp",
+      "tags": [
+        "Happy New Year 2027",
+        "Girls Photo Editing",
+        "New Year Photoshoot",
+        "Grassy Hill Photography",
+        "Walking Pose",
+        "Aviator Sunglasses",
+        "Outdoor Portrait",
+        "Cinematic Photography",
+        "Fashion Editorial",
+        "AI Photo Prompt"
+      ],
+      "difficulty": "beginner",
+      "isFeatured": false,
+      "views": 0,
+      "type": "image",
+      "assets": [
+        {
+          "title": "Sample image",
+          "type": "image",
+          "url": "https://rajaneditz.com/wp-content/uploads/2026/11/Happy-New-Year-2027-AI-Photo-Editing-Prompt-Girls.webp"
+        }
+      ]
+    },
+    {
+      "id": "new-year-2027-master-template-background-replacement-ai-photo-prompt",
+      "title": "New Year 2027 AI Photo Editing – Master Template Face & Background Replacement Prompt",
+      "description": "Create a professional New Year 2027 portrait by placing your own photo into a master reference template. Match the original subject position, scale, framing, camera angle, lighting, colors, and cinematic atmosphere while preserving your exact facial identity, hairstyle, and clothing. Keep the original background and all existing text unchanged for a seamless DSLR-quality result.",
+      "content": "",
+      "prompts": [
+        {
+          "title": "Prompt 1 · Image Editing",
+          "text": "IMAGE 1 = MASTER TEMPLATE, IMAGE 2 = AUDIENCE PHOTO.\n\nUse IMAGE 1 as the only master reference. Match its subject position, scale, framing, camera angle, perspective, depth, lighting, HD color treatment, and atmosphere.\n\nSUBJECT PLACEMENT:\nFit the person from IMAGE 2 naturally into the SAME position and scale as the subject in IMAGE 1. Never make the person unnecessarily larger. Maintain the original composition and proportions of the master template.\n\nBACKGROUND:\nKeep IMAGE 1's background environment completely unchanged. Completely remove IMAGE 2's old background with clean hair and clothing edges, leaving no halo, leftover fragments, or unwanted objects.\n\nIDENTITY & APPEARANCE:\nPreserve IMAGE 2's real face, exact identity, facial features, skin tone, hairstyle, and original clothing design and pattern. Do not beautify, redesign, or replace the person's face. Apply IMAGE 1's color treatment, lighting, and HD visual style naturally to IMAGE 2 without changing their identity or clothing design.\n\nFRAMING & BODY:\nFollow IMAGE 1's original framing. If both images are half-body, keep the final result half-body. If full-body framing is required, complete missing body parts naturally without forcing a full-body composition unnecessarily. Preserve natural pose, anatomy, and body proportions.\n\nLIGHTING & REALISM:\nMatch ground contact, shadows, perspective, and depth so the person looks genuinely photographed in IMAGE 1's environment. Blend the lighting and colors naturally without making the subject look pasted into the background.\n\nTEXT PRESERVATION:\nPreserve all text visible in IMAGE 1 exactly as shown. Do not remove, erase, alter, or omit any existing text. If IMAGE 1 contains no text, do not create or add any new text yourself.\n\nMASTER REFERENCE RULE:\nUse the current IMAGE 1 only. Never carry colors, styles, backgrounds, or visual treatments from previous images or editing tasks.\n\nQUALITY & FINAL CHECK:\nDSLR-quality realistic 8K output, exact 9:16 aspect ratio. Before finalizing, self-check subject position, scale, framing, facial identity, clothing, color treatment, background preservation, lighting, and realism. Correct any errors before producing the final image.\n\nNEGATIVE PROMPT:\nFace replacement, identity changes, altered clothing patterns, oversized subject, incorrect positioning, changed background, removed text, misspelled text, extra text, background fragments, hair halos, cutout edges, floating feet, incorrect shadows, unnatural anatomy, distorted body, mismatched lighting, blurry face, low resolution, cartoon, illustration, watermark."
+        }
+      ],
+      "categoryId": "newyear",
+      "imageUrl": "https://rajaneditz.com/wp-content/uploads/2026/11/Happy-New-Year-2027-AI-Photo-Editing-Prompt-2.webp",
+      "tags": [
+        "New Year 2027",
+        "Master Template Editing",
+        "Background Replacement",
+        "AI Photo Editing",
+        "Face Identity Preservation",
+        "Photo Manipulation",
+        "New Year Photoshoot",
+        "9:16 Portrait",
+        "DSLR Photography",
+        "Reference Image Editing"
+      ],
+      "difficulty": "beginner",
+      "isFeatured": false,
+      "views": 0,
+      "type": "image",
+      "assets": [
+        {
+          "title": "Master Background Image",
+          "type": "image",
+          "url": "https://rajaneditz.com/wp-content/uploads/2026/11/Happy-New-Year-2027-AI-Photo-Editing-Background-Prompt.webp"
+        },
+        {
+          "title": "Sample Master Template",
+          "type": "image",
+          "url": "https://rajaneditz.com/wp-content/uploads/2026/11/Happy-New-Year-2027-AI-Photo-Editing-Prompt-2.webp"
+        }
+      ]
+    },
+    {
+      "id": "viral-happy-new-year-2027-master-template-ai-photo-editing-prompt",
+      "title": "Viral Happy New Year 2027 AI Photo Editing – Master Template Background Replacement",
+      "description": "Create a viral Happy New Year 2027 portrait using a professional master template. Replace the original person with your own photo while preserving your exact face, identity, hairstyle, and clothing. Match the template's original subject placement, scale, background, lighting, colors, and cinematic HD treatment for a perfectly blended 4:5 portrait.",
+      "content": "",
+      "prompts": [
+        {
+          "title": "Prompt 1 · Image Editing",
+          "text": "IMAGE 1 = MASTER TEMPLATE, IMAGE 2 = AUDIENCE PHOTO.\n\nCurrent IMAGE 1 is the only master reference. Match its subject position, scale, framing, camera angle, perspective, depth, lighting, HD color treatment, and atmosphere.\n\nSUBJECT PLACEMENT:\nFit IMAGE 2 naturally into the SAME position and scale; never make it unnecessarily larger. Maintain the original composition and proportions of IMAGE 1.\n\nBACKGROUND:\nKeep IMAGE 1's background/environment unchanged. Completely remove IMAGE 2's old background with clean hair and clothing edges and no halo or leftover fragments.\n\nIDENTITY & APPEARANCE:\nPreserve IMAGE 2's real face, identity, hairstyle, and original clothing design/pattern. Do not alter facial features, skin tone, or natural appearance. Apply IMAGE 1's color, lighting, and HD visual treatment naturally to IMAGE 2.\n\nFRAMING & BODY:\nFollow IMAGE 1's framing. If both images are half-body, keep the final half-body. If full-body framing is required, complete missing parts naturally without forcing full-body unnecessarily. Preserve natural pose and anatomy.\n\nLIGHTING & REALISM:\nMatch ground contact, shadows, perspective, and depth so the person looks genuinely photographed there. Ensure natural blending without artificial cutout edges.\n\nTEXT PRESERVATION:\nPreserve all text visible in IMAGE 1 exactly as shown. Do not remove, erase, alter, or omit any existing text. If IMAGE 1 contains no text, do not create or add any new text yourself.\n\nMASTER REFERENCE RULE:\nUse current IMAGE 1 only. Never carry colors, styles, backgrounds, or visual treatments from previous images.\n\nQUALITY & FINAL CHECK:\nDSLR-quality, realistic 8K output, exact 4:5 aspect ratio. Self-check subject position, scale, framing, identity, color, background, lighting, and realism. Fix errors before final output.\n\nNEGATIVE PROMPT:\nDifferent face, identity changes, face distortion, altered clothing patterns, oversized subject, incorrect positioning, changed background, removed text, misspelled text, unwanted text, background fragments, hair halos, cutout edges, floating feet, incorrect shadows, unnatural anatomy, distorted body, mismatched lighting, blurry face, low resolution, cartoon, anime, illustration, watermark."
+        }
+      ],
+      "categoryId": "newyear",
+      "imageUrl": "https://rajaneditz.com/wp-content/uploads/2026/11/Viral-Happy-New-Year-2027-AI-Photo-Editing-Prompt.webp",
+      "tags": [
+        "Happy New Year 2027",
+        "Viral New Year Photo",
+        "Master Template Editing",
+        "AI Photo Editing",
+        "Background Replacement",
+        "Face Identity Preservation",
+        "4:5 Portrait",
+        "DSLR Photography",
+        "New Year Photoshoot",
+        "Reference Image Editing"
+      ],
+      "difficulty": "beginner",
+      "isFeatured": false,
+      "views": 0,
+      "type": "image",
+      "assets": [
+        {
+          "title": "Best Happy New Year 2027 Sample",
+          "type": "image",
+          "url": "https://rajaneditz.com/wp-content/uploads/2026/11/Best-Happy-New-Year-2027-AI-Photo-Editing-Prompt.webp"
+        },
+        {
+          "title": "Master Template Image",
+          "type": "image",
+          "url": "https://rajaneditz.com/wp-content/uploads/2026/11/Viral-Happy-New-Year-2027-AI-Photo-Editing-Prompt.webp"
+        }
+      ]
+    },
+    {
+      "id": "new-year-2027-master-template-9-16-ai-photo-editing-prompt",
+      "title": "New Year 2027 AI Photo Editing – Viral Master Template Background Replacement Prompt",
+      "description": "Create a stunning New Year 2027 portrait using a professional master template. Replace the original person with your own photo while keeping your exact face, identity, hairstyle, and clothing unchanged. Match the original background, subject position, scale, camera angle, lighting, colors, and cinematic atmosphere for a seamless ultra-realistic 9:16 portrait.",
+      "content": "",
+      "prompts": [
+        {
+          "title": "Prompt 1 · Image Editing",
+          "text": "IMAGE 1 = MASTER TEMPLATE, IMAGE 2 = AUDIENCE PHOTO.\n\nCurrent IMAGE 1 is the only master reference. Match its subject position, scale, framing, camera angle, perspective, depth, lighting, HD color treatment, and atmosphere.\n\nSUBJECT PLACEMENT:\nFit IMAGE 2 naturally into the SAME position and scale; never make it unnecessarily larger. Maintain the original composition and proportions of IMAGE 1.\n\nBACKGROUND:\nKeep IMAGE 1's background environment unchanged. Completely remove IMAGE 2's old background with clean hair and clothing edges and no halo or leftover fragments.\n\nIDENTITY & APPEARANCE:\nPreserve IMAGE 2's real face, identity, hairstyle, and original clothing design/pattern. Maintain the exact facial features, skin tone, and natural appearance. Apply IMAGE 1's color, lighting, and HD visual treatment naturally to IMAGE 2.\n\nFRAMING & BODY:\nFollow IMAGE 1's framing. If both images are half-body, keep the final half-body. If full-body framing is required, complete missing parts naturally without forcing full-body unnecessarily. Preserve natural pose and anatomy.\n\nLIGHTING & REALISM:\nMatch ground contact, shadows, perspective, and depth so the person looks genuinely photographed there. Ensure natural blending without artificial cutout edges or mismatched lighting.\n\nTEXT PRESERVATION:\nPreserve all text visible in IMAGE 1 exactly as shown. Do not remove, erase, alter, or omit any existing text. If IMAGE 1 contains no text, do not create or add any new text yourself.\n\nMASTER REFERENCE RULE:\nUse current IMAGE 1 only. Never carry colors, styles, backgrounds, or visual treatments from previous images.\n\nQUALITY & FINAL CHECK:\nDSLR-quality, realistic 8K output, exact 9:16 aspect ratio. Self-check subject position, scale, framing, identity, color, background, lighting, and realism. Fix errors before final output.\n\nNEGATIVE PROMPT:\nDifferent face, identity changes, face distortion, altered clothing patterns, oversized subject, incorrect positioning, changed background, removed text, misspelled text, unwanted text, background fragments, hair halos, cutout edges, floating feet, incorrect shadows, unnatural anatomy, distorted body, mismatched lighting, blurry face, low resolution, cartoon, anime, illustration, watermark."
+        }
+      ],
+      "categoryId": "newyear",
+      "imageUrl": "https://rajaneditz.com/wp-content/uploads/2026/11/New-Year-2027-AI-Photo-Editing-Prompt-2.webp",
+      "tags": [
+        "New Year 2027",
+        "Happy New Year",
+        "AI Photo Editing",
+        "Master Template Editing",
+        "Background Replacement",
+        "Face Identity Preservation",
+        "Viral Photo Editing",
+        "9:16 Portrait",
+        "DSLR Photography",
+        "Reference Image Editing"
+      ],
+      "difficulty": "beginner",
+      "isFeatured": false,
+      "views": 0,
+      "type": "image",
+      "assets": [
+        {
+          "title": "Master Template Image",
+          "type": "image",
+          "url": "https://rajaneditz.com/wp-content/uploads/2026/11/New-Year-2027-AI-Photo-Editing-Prompt-2.webp"
+        },
+        {
+          "title": "Background Image",
+          "type": "image",
+          "url": "https://rajaneditz.com/wp-content/uploads/2026/11/New-Year-2027-AI-Photo-Editing-Background-2.webp"
+        }
+      ]
+    },
+    {
+      "id": "new-year-2027-blue-shirt-grass-hill-goodbye-2026-ai-photo-prompt",
+      "title": "Goodbye 2026, A New Beginning 2027 – Blue Shirt Cinematic AI Photo Editing Prompt for Boys",
+      "description": "Create a stunning New Year 2027 cinematic portrait using your own photo. Stand confidently on a beautiful green grassy landscape wearing a bright blue shirt, black trousers, sunglasses, and red slides. Features a dreamy blue-to-white sky, lush green hills, premium natural lighting, and stylish Goodbye 2026 New Beginning 2027 typography while preserving your exact facial identity.",
+      "content": "",
+      "prompts": [
+        {
+          "title": "Prompt 1 · Image",
+          "text": "Use my uploaded photo as the ONLY face and identity reference.\n\nCreate an ultra-realistic full-body cinematic portrait, preserving my exact facial features, hairstyle, skin tone, and natural, healthy body proportions. Do not change my identity or make my body unnaturally thin.\n\nPOSE & BODY LANGUAGE:\nShow me standing in a relaxed, confident pose, looking toward the left. One hand is inside my trouser pocket and the other hangs naturally by my side. Maintain realistic body proportions and natural posture.\n\nOUTFIT:\n- Bright blue rolled-sleeve shirt.\n- Loose black trousers.\n- Black sunglasses.\n- Black wristwatch.\n- Red slides.\n\nBACKGROUND & ENVIRONMENT:\nCreate a beautiful outdoor landscape featuring a dreamy blue-to-white gradient sky, vibrant green grass, softly blurred green hills, and lush green foliage. Maintain a clean, premium cinematic atmosphere.\n\nLIGHTING:\nUse bright natural daylight with realistic shadows, balanced exposure, natural skin texture, and a premium cinematic color treatment.\n\nTYPOGRAPHY & TEXT DESIGN:\nAt the top of the image, add the following New Year typography with accurate spelling and stylish composition:\n- \"Let's\" in elegant black cursive lettering.\n- \"365/365 GOOD BYE\" in black serif typography.\n- Large distressed typography as part of the New Year headline.\n- \"2026\" with separate oversized gradient typography for the New Year transition design.\n- \"A NEW BEGINNING\" in oversized gradient lettering below.\n\nKeep all typography clearly readable, beautifully arranged, and separate from the subject. Do not cover the face or body.\n\nPHOTOGRAPHY STYLE:\nProfessional DSLR photography, ultra-realistic skin texture, sharp facial details, natural body proportions, cinematic depth of field, premium editorial photography, realistic grass and foliage, beautiful natural colors.\n\nOUTPUT:\nUltra-realistic high-resolution full-body New Year 2027 portrait with premium cinematic color grading.\n\nNEGATIVE PROMPT:\nDifferent face, identity changes, face swapping errors, altered hairstyle, unnatural skin tone, skinny body, distorted anatomy, extra fingers, deformed hands, incorrect clothing, missing accessories, duplicate limbs, blurry face, unrealistic background, misspelled text, incorrect typography, cartoon, anime, illustration, watermark."
+        }
+      ],
+      "categoryId": "newyear",
+      "imageUrl": "https://editingprompt.com/wp-content/uploads/2026/11/New-Year-2027-AI-Photo-Editing-Prompts-For-Gemini-ChatGpt.webp",
+      "tags": [
+        "New Year 2027",
+        "Goodbye 2026",
+        "A New Beginning",
+        "Boys Photo Editing",
+        "Blue Shirt Photoshoot",
+        "AI Photo Editing",
+        "New Year Typography",
+        "Green Landscape",
+        "Cinematic Portrait",
+        "Gemini Photo Prompt"
+      ],
+      "difficulty": "beginner",
+      "isFeatured": false,
+      "views": 0,
+      "type": "image",
+      "assets": [
+        {
+          "title": "Sample image",
+          "type": "image",
+          "url": "https://editingprompt.com/wp-content/uploads/2026/11/New-Year-2027-AI-Photo-Editing-Prompts-For-Gemini-ChatGpt.webp"
+        }
+      ]
+    },
+    {
+      "id": "happy-new-year-2027-white-sofa-red-roses-boy-ai-photo-prompt",
+      "title": "Welcome 2027 – White Chesterfield Sofa & Red Roses AI Photo Editing Prompt for Boys",
+      "description": "Celebrate the New Year 2027 with a luxurious cinematic photoshoot. Create an ultra-realistic portrait of yourself sitting stylishly on a white Chesterfield sofa, holding a beautiful bouquet of red roses, surrounded by a lush green field and dramatic cloudy blue sky. Features bold 2027 typography, premium fashion styling, and exact face identity preservation.",
+      "content": "",
+      "prompts": [
+        {
+          "title": "Prompt 1 · Image",
+          "text": "Use my uploaded photo as the exact face and identity reference. Create an ultra-realistic full-body portrait of me sitting stylishly on a luxurious white Chesterfield sofa.\n\nFACE & IDENTITY:\nMaintain my exact facial features, face shape, eyes, nose, lips, hairstyle, and skin tone. Preserve my original identity without beautifying, redesigning, or replacing my face.\n\nBODY & APPEARANCE:\nGive me a healthy, naturally fit, and well-proportioned body — NOT skinny or overly slim. Maintain realistic human anatomy and natural body proportions.\n\nPOSE & PROPS:\nI am sitting stylishly on a luxurious white Chesterfield sofa with one leg crossed over the other. I am holding a beautiful bouquet of red roses wrapped in elegant black paper and decorated with a red ribbon. Maintain a relaxed, confident, fashionable posture.\n\nOUTFIT:\n- White oversized shirt.\n- Loose black jeans.\n- White sneakers.\n- Stylish wristwatch.\n\nBACKGROUND & ENVIRONMENT:\nSet the scene in a lush green grass field under a dramatic dark blue cloudy sky. Include several flying birds in the background to create a cinematic outdoor atmosphere. Keep the white Chesterfield sofa clearly visible and naturally positioned in the grass.\n\nTYPOGRAPHY:\nAdd bold white distressed typography at the top of the image with the following exact text:\n- \"1/365 WELCOME\"\n- Large \"2027\"\n- \"NEW BEGINNING\"\n\nMake the typography bold, stylish, clearly readable, and visually balanced. Do not overlap the subject's face or body.\n\nLIGHTING & PHOTOGRAPHY:\nUse cinematic lighting with realistic highlights and shadows. Capture detailed fabric textures, natural skin texture, realistic red roses, and sharp facial details. Apply premium color grading with a dramatic blue sky and vibrant green landscape.\n\nCAMERA & COMPOSITION:\nFull-body portrait composition, professional DSLR photography, realistic perspective, natural body proportions, sharp subject focus, and cinematic depth of field.\n\nQUALITY:\nUltra-realistic 4K photography, premium editorial aesthetic, highly detailed textures, and professional New Year campaign styling.\n\nNEGATIVE PROMPT:\nDifferent face, identity changes, face distortion, skinny body, unnatural proportions, extra fingers, deformed hands, duplicate limbs, incorrect sofa structure, missing roses, distorted bouquet, incorrect clothing, blurry face, misspelled text, incorrect 2027 typography, cartoon, anime, illustration, watermark."
+        }
+      ],
+      "categoryId": "newyear",
+      "imageUrl": "https://editingprompt.com/wp-content/uploads/2026/11/Happy-New-Year-2027-Ai-Photo-Prompt-768x1023.webp",
+      "tags": [
+        "Happy New Year 2027",
+        "Welcome 2027",
+        "New Beginning",
+        "Boys Photo Editing",
+        "Red Roses Photoshoot",
+        "White Sofa Photography",
+        "Luxury Portrait",
+        "AI Photo Editing",
+        "Cinematic Photography",
+        "New Year Photoshoot"
+      ],
+      "difficulty": "beginner",
+      "isFeatured": false,
+      "views": 0,
+      "type": "image",
+      "assets": [
+        {
+          "title": "Sample image",
+          "type": "image",
+          "url": "https://editingprompt.com/wp-content/uploads/2026/11/Happy-New-Year-2027-Ai-Photo-Prompt-768x1023.webp"
+        }
+      ]
+    },
+    {
+      "id": "2027-new-year-goodbye-2026-welcome-2027-ocean-sunset-video-prompt",
+      "title": "Goodbye 2026 Welcome 2027 – Cinematic Ocean Sunset New Year AI Video Prompt",
+      "description": "Create a stunning cinematic New Year 2027 transition video featuring a beautiful ocean sunset, glowing red and blue 3D year typography, and emotional Hindi text. Watch 2026 disappear as 2027 rises with a smooth animated transition, creating a perfect viral New Year Instagram Reel.",
+      "content": "",
+      "prompts": [
+        {
+          "title": "Prompt 1 · Video",
+          "text": "Create a cinematic vertical 9:16 New Year transition video.\n\n1. Scene & Background\nA calm ocean at sunset with a beautiful orange and purple gradient sky. A small glowing red sun sits directly on the horizon. Gentle golden waves move slowly across the foreground, creating a peaceful and emotional atmosphere.\n\n2. Main Typography\nPlace stylish 3D text near the center-top of the frame:\n- Display \"202\" in bold black serif typography with a clean white outline.\n- Display \"Good bye\" underneath in elegant white outlined typography.\n\n3. Year Transition Animation\nCreate a smooth year-changing animation:\n- The digit \"6\" appears in glossy red with a white outline.\n- The digit \"6\" slides upward and gradually fades out of the frame.\n- The digit \"7\" appears in glossy blue with a white outline, rising smoothly from the bottom.\n- The digit \"7\" settles perfectly beside \"202\", forming the complete year \"2027\".\n- Add a soft luminous glow around both digits.\n- Use smooth easing and realistic 3D motion.\n\n4. Hindi Text Animation\nIn the lower-left corner:\n- First display \"Kuch waqt\" in a distressed bold white font.\n- Then fade in \"Baad\" underneath using an elegant golden-yellow serif font.\n- Keep both text elements clearly readable and visually balanced.\n\n5. Cinematic Camera & Atmosphere\n- Slow cinematic camera push-in.\n- Gentle ocean waves moving naturally.\n- Warm orange and purple sunset lighting.\n- Emotional and nostalgic New Year atmosphere.\n- Premium cinematic film color grading.\n- Smooth typography transitions and subtle glowing effects.\n\n6. Video Specifications\n- Duration: 6 seconds.\n- Aspect ratio: 9:16 vertical.\n- Frame rate: 24fps.\n- Ultra-realistic cinematic quality.\n- Smooth animation and transitions.\n- Keep all text correctly spelled and readable throughout.\n- No additional text, logos, or watermarks."
+        }
+      ],
+      "categoryId": "new-year",
+      "imageUrl": "https://yourimageshare.com/ib/KFQtkzBw7n.jpg",
+      "videoUrl": "https://yourimageshare.com/ib/mRjxFHJ6by.mp4",
+      "tags": [
+        "New Year 2027",
+        "Goodbye 2026",
+        "Welcome 2027",
+        "New Year Transition",
+        "Ocean Sunset",
+        "3D Typography",
+        "Hindi Text",
+        "Instagram Reels",
+        "AI Video Prompt",
+        "Cinematic"
+      ],
+      "difficulty": "beginner",
+      "isFeatured": false,
+      "views": 0,
+      "type": "video",
+      "assets": [
+        {
+          "title": "Sample image",
+          "type": "image",
+          "url": "https://yourimageshare.com/ib/KFQtkzBw7n.jpg"
+        },
+        {
+          "title": "Sample video",
+          "type": "video",
+          "url": "https://yourimageshare.com/ib/mRjxFHJ6by.mp4"
         }
       ]
     }
