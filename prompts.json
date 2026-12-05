@@ -1,7 +1,7 @@
 {
   "schemaVersion": 6,
-  "version": 41,
-  "updatedAt": "2026-12-02T08:33:00Z",
+  "version": 42,
+  "updatedAt": "2026-12-05T04:10:00Z",
   "categories": [
     {
       "id": "trending",
@@ -3751,7 +3751,7 @@
           "text": "Create a cinematic vertical 9:16 New Year transition video.\n\n1. Scene & Background\nA calm ocean at sunset with a beautiful orange and purple gradient sky. A small glowing red sun sits directly on the horizon. Gentle golden waves move slowly across the foreground, creating a peaceful and emotional atmosphere.\n\n2. Main Typography\nPlace stylish 3D text near the center-top of the frame:\n- Display \"202\" in bold black serif typography with a clean white outline.\n- Display \"Good bye\" underneath in elegant white outlined typography.\n\n3. Year Transition Animation\nCreate a smooth year-changing animation:\n- The digit \"6\" appears in glossy red with a white outline.\n- The digit \"6\" slides upward and gradually fades out of the frame.\n- The digit \"7\" appears in glossy blue with a white outline, rising smoothly from the bottom.\n- The digit \"7\" settles perfectly beside \"202\", forming the complete year \"2027\".\n- Add a soft luminous glow around both digits.\n- Use smooth easing and realistic 3D motion.\n\n4. Hindi Text Animation\nIn the lower-left corner:\n- First display \"Kuch waqt\" in a distressed bold white font.\n- Then fade in \"Baad\" underneath using an elegant golden-yellow serif font.\n- Keep both text elements clearly readable and visually balanced.\n\n5. Cinematic Camera & Atmosphere\n- Slow cinematic camera push-in.\n- Gentle ocean waves moving naturally.\n- Warm orange and purple sunset lighting.\n- Emotional and nostalgic New Year atmosphere.\n- Premium cinematic film color grading.\n- Smooth typography transitions and subtle glowing effects.\n\n6. Video Specifications\n- Duration: 6 seconds.\n- Aspect ratio: 9:16 vertical.\n- Frame rate: 24fps.\n- Ultra-realistic cinematic quality.\n- Smooth animation and transitions.\n- Keep all text correctly spelled and readable throughout.\n- No additional text, logos, or watermarks."
         }
       ],
-      "categoryId": "new-year",
+      "categoryId": "newyear",
       "imageUrl": "https://yourimageshare.com/ib/KFQtkzBw7n.jpg",
       "videoUrl": "https://yourimageshare.com/ib/mRjxFHJ6by.mp4",
       "tags": [
@@ -3780,6 +3780,198 @@
           "title": "Sample video",
           "type": "video",
           "url": "https://yourimageshare.com/ib/mRjxFHJ6by.mp4"
+        }
+      ]
+    },
+    {
+      "id": "new-year-2027-hopeful-new-beginning-hilltop-forest-valley-cinematic-video-prompt",
+      "title": "New Beginning 2027 – Cinematic Hilltop Sunset & Forest Valley AI Video Prompt",
+      "description": "Create a breathtaking cinematic New Year video featuring a young man standing on an old stone ledge overlooking a vast misty green forest valley. With warm golden-hour sunset lighting, gentle wind, dreamy atmosphere, and emotional camera movements, this cinematic 20-second video represents hope, reflection, and a fresh beginning for 2027.",
+      "content": "",
+      "prompts": [
+        {
+          "title": "Prompt 1 · Video",
+          "text": "Create a cinematic vertical 9:16 video featuring a young man experiencing a peaceful and emotional moment on a hilltop overlooking a vast misty forest valley.\n\n1. Character & Outfit\nA young man with medium-length wavy hair, wearing:\n- Rust-red loose linen shirt with rolled-up sleeves.\n- Dark navy baggy trousers.\n- Light-colored slip-on sandals.\nMaintain consistent clothing, hairstyle, body proportions, and character appearance throughout the video.\n\n2. Scene & Environment\nThe man walks slowly along the edge of an old stone ledge on a hilltop, viewed from behind. He eventually stops at the edge and looks out over a vast misty green forest valley with distant plains.\n\n3. Background & Lighting\n- Beautiful golden-hour sunset.\n- Warm yellow-orange hazy sky with soft clouds.\n- Light fog covering the distant horizon.\n- Vast green forest valley.\n- Dreamy and peaceful atmosphere.\n- Natural golden sunlight and soft shadows.\n\n4. Character Movement & Emotion\nThe man slowly turns his head and body, looks down toward the valley, shifts his weight, and lets his arms hang naturally.\nHis body language should express reflection, peace, hope, and excitement about a new beginning.\nWind gently moves his wavy hair and loose linen shirt.\n\n5. Camera & Cinematography\n- Slow handheld-style camera movement.\n- Subtle cinematic push-in.\n- Shallow depth of field.\n- Warm film color grading.\n- Soft lens glow.\n- Realistic human movement and natural wind simulation.\n- Smooth, emotionally engaging cinematic motion.\n\n6. Composition\n- Vertical 9:16 framing.\n- Full-body or medium-long shot from behind.\n- Keep the man positioned naturally within the scene.\n- Leave the top third of the frame as clear sky with empty space for a title.\n\n7. Quality\nUltra-realistic 4K cinematic video, natural anatomy, realistic environmental details, smooth motion, professional film cinematography.\n\n8. Extension Prompt (For Seconds 8–20)\nContinue the exact same scene without changing the character, outfit, environment, or lighting.\nThe man stays on the stone ledge facing the misty valley. He slowly turns sideways, looks down toward the valley, and then looks back toward the horizon. He takes a deep breath as his shoulders gradually relax.\nThe wind continues gently blowing his hair and rust-red linen shirt.\nThe camera slowly orbits slightly around him, revealing more of the beautiful misty forest valley.\nMaintain the same golden sunset lighting, warm cinematic color grading, dreamy atmosphere, realistic movement, and emotional storytelling.\n\nIMPORTANT: Maintain perfect scene continuity between the original video and extension. Do not change the character's appearance, clothing, location, weather, or lighting."
+        }
+      ],
+      "categoryId": "newyear",
+      "imageUrl": "https://yourimageshare.com/ib/oQQIxCy3U8.jpg",
+      "videoUrl": "https://yourimageshare.com/ib/W4tsXWrgu0.mp4",
+      "tags": [
+        "New Year 2027",
+        "New Beginning",
+        "Fresh Start",
+        "Hope",
+        "Motivational Video",
+        "Hilltop Cinematic",
+        "Forest Valley",
+        "Golden Hour",
+        "Sunset",
+        "AI Video Prompt",
+        "Instagram Reels",
+        "Cinematic"
+      ],
+      "difficulty": "beginner",
+      "isFeatured": false,
+      "views": 0,
+      "type": "video",
+      "assets": [
+        {
+          "title": "Sample image",
+          "type": "image",
+          "url": "https://yourimageshare.com/ib/oQQIxCy3U8.jpg"
+        },
+        {
+          "title": "Sample video",
+          "type": "video",
+          "url": "https://yourimageshare.com/ib/W4tsXWrgu0.mp4"
+        }
+      ]
+    },
+    {
+      "id": "indian-city-golden-hour-jaipur-street-evening-road-sunset-viewpoint-video-prompts",
+      "title": "Golden Hour India – Jaipur Street, Hazy Evening Road & Cinematic Sunset Viewpoint Video Prompts",
+      "description": "Create a beautiful three-scene cinematic Indian city video featuring Jaipur's golden morning streets, a dreamy hazy evening road, and a peaceful sunset viewpoint. Experience warm amber sunlight, moving traffic, busy Indian streets, glowing sunsets, and realistic cinematic camera movements. Perfect for aesthetic Instagram Reels, travel videos, and New Year storytelling.",
+      "content": "",
+      "prompts": [
+        {
+          "title": "Prompt 1 · Video – Golden Morning Street",
+          "text": "Create a realistic cinematic vertical 9:16 video of a busy Indian city street in Jaipur during golden hour.\n\n1. Environment & Location\nA lively Jaipur city street with old pink-sandstone buildings on the left side and vintage street lamps lining the road. Tall roadside trees create beautiful natural shadows across the street.\n\n2. Street Activities\nInclude realistic everyday Indian street activities:\n- Green-and-yellow auto-rickshaws moving along the road.\n- Motorbikes passing naturally.\n- A man pushing a traditional food cart.\n- Pedestrians walking along the roadside.\n- Natural traffic movement and busy city life.\n\n3. Lighting & Atmosphere\nWarm orange golden-hour sunlight floods through the tall trees. Long, soft shadows fall across the road. Add subtle atmospheric haze and a beautiful warm amber cinematic color grade.\n\n4. Camera Movement\n- Handheld smartphone camera feeling.\n- Eye-level perspective.\n- Slowly push the camera forward along the street.\n- Natural camera movement and realistic motion.\n- Shallow atmospheric haze.\n\n5. Audio & Quality\nInclude ambient Indian street sounds, distant vehicle horns, and a soft city hum. Ultra-realistic details, natural movement, cinematic 4K quality.\n\nFORMAT: Vertical 9:16, realistic cinematic video, no text, no subtitles, no watermark."
+        },
+        {
+          "title": "Prompt 2 · Video – Hazy Evening Road & Sun",
+          "text": "Create a realistic cinematic vertical 9:16 video of a wide Indian city road during a beautiful hazy evening.\n\n1. Environment & Background\nA wide Indian city road stretching toward the horizon. The sky has a dreamy peach-and-lavender gradient with a large soft glowing sun sitting low over the horizon. A beautiful golden skyscraper stands in the distant background.\n\n2. Traffic & Movement\nCars, auto-rickshaws, and motorbikes move naturally away from the camera down the road. Maintain realistic Indian traffic movement with natural spacing and perspective.\n\n3. Lighting & Atmosphere\n- Soft hazy evening sunlight.\n- Warm pastel peach and lavender sky.\n- Subtle golden sunlight reflecting across the road.\n- Light dust particles floating in the air.\n- Gentle cinematic lens glow.\n- Dreamy and peaceful urban atmosphere.\n\n4. Camera Movement\n- Camera glides slowly forward along the road.\n- Smooth cinematic forward movement.\n- Natural perspective and realistic depth.\n- Subtle lens flare and atmospheric haze.\n\n5. Audio & Quality\nInclude soft ambient traffic sounds, distant horns, and natural city ambience. Warm pastel cinematic color grading, realistic environmental details, ultra-realistic 4K quality.\n\nFORMAT: Vertical 9:16, cinematic realistic video, no text, no subtitles, no watermark."
+        },
+        {
+          "title": "Prompt 3 · Video – Cinematic Sunset Viewpoint",
+          "text": "Create a peaceful and emotional cinematic vertical 9:16 video of a beautiful sunset viewed from a rocky hilltop overlooking a distant city.\n\n1. Scene & Composition\nThree silhouetted people stand together on a rocky hilltop viewpoint, quietly watching a glowing orange sunset. Bare tree branches naturally frame the upper portion of the shot. A large glowing sun sits low above a hazy city skyline in the distance.\n\n2. Background & Lighting\n- Deep orange and amber sunset sky.\n- Large glowing sun near the horizon.\n- Hazy distant city skyline.\n- Dark natural silhouettes of three people.\n- Rocky hilltop foreground.\n- Bare tree branches framing the top of the composition.\n\n3. Atmosphere & Emotion\nCreate a calm, peaceful, reflective evening atmosphere. The scene should feel cinematic, nostalgic, and emotionally beautiful, like a memorable sunset moment shared with friends.\n\n4. Camera Movement\n- Very slow cinematic camera push-in.\n- Keep all three people naturally silhouetted.\n- Preserve the sun's position and overall composition.\n- Subtle natural movement in the surrounding environment.\n\n5. Audio & Quality\nInclude gentle evening wind and soft natural outdoor ambience. Realistic lighting, atmospheric depth, warm cinematic color grading, ultra-realistic 4K details.\n\nFORMAT: Vertical 9:16, realistic cinematic video, no text, no subtitles, no watermark."
+        }
+      ],
+      "categoryId": "newyear",
+      "imageUrl": "https://yourimageshare.com/ib/f7W5V4069E.jpg",
+      "videoUrl": "https://yourimageshare.com/ib/KUbF2dYIrJ.mp4",
+      "tags": [
+        "Indian City",
+        "Jaipur",
+        "Golden Hour",
+        "Morning Street",
+        "Evening Road",
+        "Sunset Viewpoint",
+        "Cinematic Sunset",
+        "Indian Street",
+        "Travel Video",
+        "Aesthetic Video",
+        "Instagram Reels",
+        "AI Video Prompts",
+        "2027"
+      ],
+      "difficulty": "beginner",
+      "isFeatured": false,
+      "views": 0,
+      "type": "video",
+      "assets": [
+        {
+          "title": "Sample image",
+          "type": "image",
+          "url": "https://yourimageshare.com/ib/f7W5V4069E.jpg"
+        },
+        {
+          "title": "Sample video",
+          "type": "video",
+          "url": "https://yourimageshare.com/ib/KUbF2dYIrJ.mp4"
+        }
+      ]
+    },
+    {
+      "id": "cinematic-lake-sunset-glowing-orange-sun-golden-reflection-ai-video-prompt",
+      "title": "Dreamy Lake Sunset – Glowing Orange Sun & Golden Water Reflection AI Video Prompt",
+      "description": "Create a peaceful ultra-realistic cinematic sunset video featuring a glowing orange sun slowly sinking behind a tree-covered island, with beautiful golden reflections shimmering across calm lake water. This aesthetic Google Flow video prompt creates a dreamy 22-second sunset scene with warm colors, subtle camera movement, and relaxing evening ambience.",
+      "content": "",
+      "prompts": [
+        {
+          "title": "Prompt 1 · Video",
+          "text": "Create a realistic cinematic vertical 9:16 sunset video, filmed with a smartphone camera.\n\n1. Scene & Environment\nA calm lake at sunset. A bright glowing orange sun sits low in a hazy sky, just above a dark silhouetted island covered with trees on the distant horizon.\n\n2. Water & Sun Reflection\n- A beautiful golden sun reflection stretches vertically across the lake.\n- Gentle ripples move naturally across the water surface.\n- Golden sunlight shimmers and reflects realistically on the moving water.\n- Maintain a peaceful and natural lake environment.\n\n3. Sky & Background\n- Soft gradient sky transitioning from pale blue-grey at the top to deep orange near the sun.\n- A large glowing orange sun positioned low above the horizon.\n- Dark tree-covered island silhouette in the distance.\n- Bare tree branches silhouetted in the top-left corner of the frame.\n- Light atmospheric haze surrounding the sun.\n\n4. Camera Movement\n- Nearly static smartphone camera perspective.\n- Very slight natural handheld camera sway.\n- Slow and subtle cinematic push-in.\n- Keep the same camera angle and framing throughout.\n- The sun gradually sinks toward the horizon.\n\n5. Lighting & Cinematic Style\n- Warm golden-hour color grading.\n- Soft natural lens glow around the sun.\n- Realistic atmospheric lighting.\n- Peaceful, dreamy, relaxing sunset mood.\n- Natural water movement and realistic reflections.\n\n6. Audio & Atmosphere\nInclude gentle water sounds and soft evening ambient nature sounds. Maintain a calm, relaxing atmosphere.\n\n7. Video Specifications\n- Vertical 9:16 aspect ratio.\n- Approximately 8 seconds for the initial clip.\n- Smartphone-shot realistic appearance.\n- Ultra-realistic cinematic quality.\n- Smooth natural movement.\n- No people, no text, no subtitles, no logos, and no watermark.\n\nEXTENSION PROMPT (Continue from seconds 8–22):\nContinue the exact same sunset scene seamlessly without changing the camera position, angle, framing, or environment.\n\nThe orange sun slowly sinks slightly lower toward the horizon and gradually glows brighter. The sky deepens into a rich orange color as the sunset progresses. Gentle water ripples continue moving naturally, catching increasingly beautiful golden sunlight. The vertical golden reflection across the lake becomes brighter and more luminous.\n\nMaintain the same dark tree-covered island silhouette, bare branches in the top-left corner, and peaceful lake environment.\n\nKeep the camera nearly static with subtle handheld sway and a very slow cinematic push-in. Preserve the same realistic smartphone footage appearance, warm golden-hour color grading, soft lens glow, and calm evening ambience.\n\nIMPORTANT: The extension must look like a continuous recording of the original clip. Do not introduce new objects, people, text, camera angles, or scene transitions."
+        }
+      ],
+      "categoryId": "newyear",
+      "imageUrl": "https://yourimageshare.com/ib/od2gy0DJBb.jpg",
+      "videoUrl": "https://yourimageshare.com/ib/1uvi35GI67.mp4",
+      "tags": [
+        "Sunset",
+        "Lake Sunset",
+        "Golden Hour",
+        "Orange Sun",
+        "Water Reflection",
+        "Nature Cinematic",
+        "Aesthetic Video",
+        "Peaceful Evening",
+        "Google Flow",
+        "AI Video Prompt",
+        "Instagram Reels",
+        "Cinematic 4K",
+        "2027"
+      ],
+      "difficulty": "beginner",
+      "isFeatured": false,
+      "views": 0,
+      "type": "video",
+      "assets": [
+        {
+          "title": "Sample image",
+          "type": "image",
+          "url": "https://yourimageshare.com/ib/od2gy0DJBb.jpg"
+        },
+        {
+          "title": "Sample video",
+          "type": "video",
+          "url": "https://yourimageshare.com/ib/1uvi35GI67.mp4"
+        }
+      ]
+    },
+    {
+      "id": "cinematic-young-man-lake-sunset-silhouette-motivational-ai-video-prompt",
+      "title": "Sunset Reflection – Young Man Watching Golden Lake Sunset AI Video Prompt",
+      "description": "Create a cinematic and motivational sunset video featuring a young man standing silently on a grassy lakeshore, watching a beautiful glowing orange sun over a peaceful lake. With golden water reflections, dark tree silhouettes, gentle wind, and smooth camera movement, this realistic 20-second Google Flow video captures a powerful feeling of peace, reflection, and new beginnings.",
+      "content": "",
+      "prompts": [
+        {
+          "title": "Prompt 1 · Video",
+          "text": "Create an ultra-realistic cinematic vertical 9:16 video, filmed with a smartphone camera.\n\n1. Character & Appearance\nA young man seen from behind, wearing:\n- Dark checked flannel shirt.\n- Loose black trousers.\nMaintain consistent clothing, hairstyle, body proportions, and character appearance throughout the video.\n\n2. Scene & Environment\nThe young man slowly walks onto a beautiful grassy lakeshore. He eventually stops and stands still, quietly watching the sunset over a calm lake.\n\nA large glowing orange sun sits low on the horizon. Dark silhouetted trees line the far shoreline, creating a beautiful natural landscape.\n\n3. Character Actions & Body Language\n- The man slowly walks toward the lake.\n- He stops on the grassy shore and looks toward the glowing sun.\n- He gently touches his hair once with one hand.\n- He then lowers his hand and remains standing still.\n- His body language is calm, reflective, peaceful, and hopeful.\n- Movements should feel natural and emotionally expressive.\n\n4. Sky & Water Details\n- Large glowing orange sun positioned low above the lake horizon.\n- Golden sunlight reflection shimmering across gently rippling water.\n- Dark silhouetted trees along the distant shoreline.\n- Sky transitioning from soft blue-grey at the top to deep orange near the sun.\n- Natural atmospheric haze around the sunset.\n- Realistic water reflections and gentle waves.\n\n5. Camera Movement\n- Begin with an eye-level camera angle positioned behind the young man.\n- Slowly pan the camera toward the right while keeping the man in frame.\n- Add a subtle handheld smartphone camera feel.\n- Maintain natural perspective and cinematic depth.\n- Smooth and slow camera movement.\n\n6. Lighting & Cinematic Style\n- Warm golden-hour color grading.\n- Soft cinematic lens flare.\n- Strong silhouette contrast.\n- Natural sunset illumination.\n- Emotional and motivational atmosphere.\n- Realistic environmental details and smooth motion.\n\n7. Audio & Quality\nInclude gentle wind and peaceful water ambience. Ultra-realistic 4K cinematic quality, natural human movement, realistic lighting, and professional smartphone-shot appearance.\n\nVIDEO FORMAT: Vertical 9:16, no text, no subtitles, no logos, no watermark.\n\nEXTENSION PROMPT (Continue from seconds 8–20):\nContinue the exact same scene seamlessly from the previous clip.\n\nThe young man remains standing still on the grassy lakeshore, facing the glowing orange sun. He quietly watches the sunset without making any major body movements.\n\nThe camera continues drifting slowly toward the right, maintaining the same eye-level perspective and keeping the man naturally within the frame.\n\nThe orange sun gradually glows brighter, while gentle ripples on the lake catch increasingly beautiful golden sunlight. The reflection stretches and shimmers naturally across the water.\n\nMaintain the same dark silhouetted trees along the distant shoreline, grassy foreground, blue-grey-to-orange gradient sky, and peaceful sunset atmosphere.\n\nKeep the same character, outfit, body proportions, lighting, camera movement, and framing. Preserve realistic smartphone footage, warm golden-hour color grading, soft lens flare, and gentle wind and water ambience.\n\nIMPORTANT: The extension must look like a continuous recording of the original scene. No character changes, no outfit changes, no sudden camera movements, no scene transitions, and no additional people or objects."
+        }
+      ],
+      "categoryId": "newyear",
+      "imageUrl": "https://yourimageshare.com/ib/phePzo7mV3.jpg",
+      "videoUrl": "https://yourimageshare.com/ib/yu3N3yT0lg.mp4",
+      "tags": [
+        "Sunset",
+        "Lake Sunset",
+        "Young Man",
+        "Golden Hour",
+        "Motivational Video",
+        "New Beginning",
+        "Silhouette",
+        "Nature Cinematic",
+        "Aesthetic Video",
+        "Google Flow",
+        "AI Video Prompt",
+        "Instagram Reels",
+        "Cinematic 4K",
+        "2027"
+      ],
+      "difficulty": "beginner",
+      "isFeatured": false,
+      "views": 0,
+      "type": "video",
+      "assets": [
+        {
+          "title": "Sample image",
+          "type": "image",
+          "url": "https://yourimageshare.com/ib/phePzo7mV3.jpg"
+        },
+        {
+          "title": "Sample video",
+          "type": "video",
+          "url": "https://yourimageshare.com/ib/yu3N3yT0lg.mp4"
         }
       ]
     }
